@@ -1,0 +1,1001 @@
+Transaction_ID,User_ID,Transaction_Amount,Transaction_Type,Time_of_Transaction,Device_Used,Location,Previous_Fraud,Account_Age_Days,Number_of_Transactions,Payment_Method,Fraudulent
+T0,3849,56.62,ATM Withdrawal,20,Tablet,London,1,1228,33,Debit Card,0
+T1,3577,220.22,POS Terminal,19,Tablet,Tokyo,9,2568,38,Credit Card,1
+T2,9120,14.03,POS Terminal,23,Desktop,Tokyo,0,2263,44,Crypto,0
+T3,2678,109.37,ATM Withdrawal,19,Desktop,Paris,1,3428,97,Crypto,0
+T4,1814,36.56,ATM Withdrawal,0,Mobile,Tokyo,0,2065,18,Credit Card,0
+T5,6734,60.19,ATM Withdrawal,4,Mobile,Paris,1,2906,77,Credit Card,0
+T6,8570,66.53,Online Purchase,15,Tablet,Paris,1,3310,48,Debit Card,0
+T7,9472,228.31,ATM Withdrawal,19,Tablet,Paris,1,1095,39,Crypto,0
+T8,2917,42.71,ATM Withdrawal,22,Mobile,New York,0,1948,9,Credit Card,0
+T9,5261,45.64,ATM Withdrawal,8,Tablet,San Francisco,1,881,18,Cash,0
+T10,7493,123.46,Online Purchase,1,Desktop,Tokyo,0,19,58,Crypto,0
+T11,4440,69.09,POS Terminal,6,Mobile,London,1,2719,49,Credit Card,0
+T12,8164,7.52,Online Purchase,5,Mobile,New York,1,1009,44,Credit Card,0
+T13,2324,129.89,Online Purchase,4,Desktop,Tokyo,0,3593,57,Crypto,0
+T14,8241,41.08,POS Terminal,7,Desktop,New York,0,2447,93,Debit Card,0
+T15,1823,125.82,ATM Withdrawal,2,Desktop,San Francisco,1,2794,90,Crypto,0
+T16,9168,732.9,POS Terminal,10,Mobile,London,9,1937,50,Crypto,1
+T17,1225,18.28,POS Terminal,11,Tablet,New York,0,1866,72,Cash,0
+T18,2734,288.72,ATM Withdrawal,12,Tablet,San Francisco,1,866,25,Cash,0
+T19,1345,97.79,ATM Withdrawal,17,Mobile,London,0,1220,7,Crypto,0
+T20,9162,50.58,Online Purchase,16,Mobile,Tokyo,1,1756,45,Credit Card,0
+T21,5380,98.41,Online Purchase,19,Tablet,Tokyo,0,1799,83,Cash,0
+T22,9433,51.21,POS Terminal,11,Tablet,Tokyo,0,1213,43,Debit Card,0
+T23,9340,371.69,POS Terminal,9,Tablet,San Francisco,0,3202,30,Crypto,1
+T24,9512,9.33,POS Terminal,16,Mobile,London,1,2157,37,Credit Card,0
+T25,4719,411.53,POS Terminal,20,Desktop,London,0,178,96,Cash,0
+T26,2636,116.6,POS Terminal,17,Mobile,San Francisco,0,1411,15,Crypto,0
+T27,5188,272.47,POS Terminal,12,Tablet,San Francisco,0,127,22,Crypto,0
+T28,4051,0.64,ATM Withdrawal,14,Tablet,Tokyo,1,943,65,Cash,0
+T29,2755,36.88,ATM Withdrawal,13,Tablet,Paris,0,1781,22,Credit Card,1
+T30,6116,1.11,POS Terminal,6,Desktop,New York,0,3628,79,Debit Card,0
+T31,8687,104.26,POS Terminal,9,Mobile,San Francisco,1,897,26,Credit Card,0
+T32,6596,190.52,ATM Withdrawal,23,Tablet,New York,0,2624,42,Credit Card,0
+T33,6726,3.31,POS Terminal,10,Tablet,Paris,1,2972,69,Cash,0
+T34,9352,11.71,POS Terminal,9,Desktop,New York,1,1778,13,Cash,0
+T35,6387,20.52,ATM Withdrawal,2,Mobile,Tokyo,0,2414,54,Crypto,0
+T36,3371,27.34,POS Terminal,10,Mobile,Paris,1,2858,15,Debit Card,0
+T37,9415,303.26,POS Terminal,8,Tablet,Paris,0,588,52,Cash,0
+T38,2077,4.94,ATM Withdrawal,16,Mobile,New York,1,546,16,Crypto,0
+T39,2353,60.48,ATM Withdrawal,10,Desktop,Paris,0,3633,31,Debit Card,0
+T40,2059,54.26,Online Purchase,16,Mobile,Paris,0,524,35,Crypto,0
+T41,8056,107.5,Online Purchase,10,Desktop,New York,1,182,57,Debit Card,0
+T42,2342,140.76,POS Terminal,16,Desktop,New York,0,2689,92,Crypto,0
+T43,7288,49.58,ATM Withdrawal,17,Mobile,New York,1,2377,15,Cash,0
+T44,6713,75.75,Online Purchase,7,Mobile,San Francisco,1,3052,70,Crypto,0
+T45,5171,161.24,Online Purchase,2,Desktop,London,1,284,16,Credit Card,0
+T46,5426,15.18,Online Purchase,5,Mobile,Paris,0,729,24,Cash,0
+T47,4890,149.4,ATM Withdrawal,18,Desktop,Tokyo,0,2350,52,Cash,0
+T48,2693,100.14,Online Purchase,1,Tablet,Paris,0,2881,77,Credit Card,0
+T49,9128,247.42,Online Purchase,13,Tablet,Paris,2,2758,21,Crypto,1
+T50,1419,37.37,POS Terminal,13,Mobile,Paris,0,404,84,Crypto,0
+T51,1190,119.08,Online Purchase,8,Desktop,Tokyo,1,3515,71,Cash,0
+T52,3491,170.36,Online Purchase,6,Desktop,Tokyo,1,3290,20,Credit Card,0
+T53,5260,348.4,ATM Withdrawal,22,Desktop,Tokyo,8,3392,44,Cash,1
+T54,9787,72.92,POS Terminal,7,Desktop,New York,1,357,99,Credit Card,0
+T55,9335,275.22,ATM Withdrawal,11,Desktop,San Francisco,1,1869,99,Crypto,0
+T56,8206,7.92,POS Terminal,0,Desktop,San Francisco,1,1823,7,Debit Card,0
+T57,7882,97.78,POS Terminal,18,Mobile,New York,1,2249,2,Debit Card,0
+T58,9445,51.4,POS Terminal,12,Tablet,Tokyo,0,1136,5,Debit Card,0
+T59,5312,202.7,Online Purchase,17,Desktop,Tokyo,0,3011,89,Debit Card,0
+T60,6063,26.93,ATM Withdrawal,4,Mobile,Paris,0,472,47,Crypto,0
+T61,5976,24.29,ATM Withdrawal,16,Desktop,Tokyo,0,365,39,Cash,0
+T62,8777,67.22,Online Purchase,22,Mobile,London,1,3310,39,Credit Card,0
+T63,9702,121.97,POS Terminal,7,Desktop,Tokyo,1,2199,57,Debit Card,0
+T64,3327,347.71,Online Purchase,21,Mobile,Tokyo,1,1272,10,Crypto,0
+T65,8418,16.06,POS Terminal,17,Desktop,Tokyo,0,754,98,Crypto,0
+T66,5014,80.04,ATM Withdrawal,18,Tablet,Paris,1,25,51,Debit Card,0
+T67,3738,64.1,Online Purchase,9,Mobile,New York,0,1193,35,Credit Card,0
+T68,1659,83.92,POS Terminal,2,Tablet,Paris,1,3006,65,Cash,0
+T69,3744,17.87,ATM Withdrawal,0,Tablet,San Francisco,0,2533,50,Crypto,0
+T70,8714,31.44,ATM Withdrawal,12,Desktop,Tokyo,0,960,24,Debit Card,0
+T71,8027,100.51,POS Terminal,8,Mobile,London,0,741,46,Crypto,0
+T72,4769,212.75,Online Purchase,18,Mobile,San Francisco,0,309,66,Credit Card,0
+T73,2066,186.29,Online Purchase,11,Desktop,Tokyo,0,760,80,Credit Card,0
+T74,9684,8.94,ATM Withdrawal,10,Desktop,San Francisco,1,68,72,Crypto,0
+T75,3869,133.78,ATM Withdrawal,22,Desktop,Tokyo,0,752,47,Credit Card,0
+T76,3204,70.55,Online Purchase,23,Mobile,Tokyo,0,893,16,Debit Card,0
+T77,3979,1445.36,POS Terminal,15,Tablet,London,9,3202,30,Credit Card,1
+T78,5158,202.43,POS Terminal,9,Tablet,San Francisco,0,1493,44,Crypto,0
+T79,3551,81.6,ATM Withdrawal,0,Tablet,Tokyo,0,780,28,Cash,0
+T80,1851,26.13,ATM Withdrawal,23,Desktop,Tokyo,0,3045,32,Crypto,0
+T81,7938,560.86,POS Terminal,19,Tablet,San Francisco,0,2052,14,Debit Card,0
+T82,6161,169.99,Online Purchase,8,Tablet,San Francisco,0,545,18,Crypto,0
+T83,1717,11.04,Online Purchase,1,Mobile,Tokyo,1,197,29,Cash,0
+T84,3645,105.04,Online Purchase,18,Mobile,New York,0,2265,96,Cash,0
+T85,3891,15.34,Online Purchase,4,Mobile,London,0,1382,36,Cash,0
+T86,6305,60.21,Online Purchase,16,Tablet,Paris,0,71,9,Cash,0
+T87,5780,84.54,POS Terminal,22,Tablet,Paris,0,2468,62,Credit Card,0
+T88,2761,86.37,ATM Withdrawal,21,Tablet,New York,1,758,66,Cash,0
+T89,2460,8.96,ATM Withdrawal,16,Mobile,Tokyo,0,1575,26,Crypto,0
+T90,8992,159.67,Online Purchase,0,Tablet,Paris,0,3298,87,Credit Card,0
+T91,7731,372.41,ATM Withdrawal,7,Mobile,San Francisco,0,2726,79,Debit Card,0
+T92,1924,23.05,POS Terminal,22,Desktop,Paris,1,3524,26,Debit Card,0
+T93,2045,154.34,POS Terminal,14,Desktop,Paris,0,410,11,Credit Card,0
+T94,3612,16.87,POS Terminal,11,Mobile,London,0,1854,22,Cash,0
+T95,2218,440.0,Online Purchase,13,Tablet,Paris,1,3092,38,Credit Card,0
+T96,8326,61.58,POS Terminal,15,Desktop,Tokyo,1,1375,9,Crypto,0
+T97,9311,10.82,ATM Withdrawal,8,Desktop,Tokyo,1,792,24,Cash,0
+T98,9932,7.02,ATM Withdrawal,10,Desktop,New York,0,1017,24,Debit Card,0
+T99,4719,56.37,Online Purchase,21,Desktop,Paris,1,3439,58,Crypto,0
+T100,2363,1800.23,ATM Withdrawal,9,Tablet,San Francisco,6,2960,26,Crypto,1
+T101,5218,131.76,Online Purchase,8,Mobile,Paris,1,3575,97,Cash,0
+T102,6742,14.52,POS Terminal,21,Tablet,Paris,1,2766,88,Crypto,0
+T103,6256,80.7,ATM Withdrawal,3,Tablet,London,0,1904,5,Crypto,0
+T104,4987,4.3,POS Terminal,19,Mobile,New York,1,478,54,Credit Card,0
+T105,4436,211.29,ATM Withdrawal,12,Tablet,Paris,0,1270,97,Crypto,0
+T106,9989,70.77,POS Terminal,19,Mobile,New York,1,1138,66,Credit Card,0
+T107,2930,288.35,Online Purchase,13,Tablet,New York,0,2570,66,Crypto,0
+T108,8996,104.88,POS Terminal,17,Mobile,Paris,0,3462,20,Cash,0
+T109,9792,58.12,Online Purchase,13,Tablet,San Francisco,0,408,92,Cash,0
+T110,7861,1160.93,POS Terminal,23,Tablet,New York,4,3092,74,Debit Card,1
+T111,4974,22.38,POS Terminal,7,Tablet,Paris,1,2059,53,Cash,0
+T112,2202,15.83,ATM Withdrawal,11,Tablet,London,0,3484,53,Credit Card,0
+T113,9996,224.95,ATM Withdrawal,11,Desktop,Paris,0,1481,91,Credit Card,0
+T114,6791,300.05,POS Terminal,4,Tablet,Paris,1,472,4,Cash,0
+T115,8575,18.6,Online Purchase,18,Desktop,Tokyo,1,2430,96,Debit Card,0
+T116,4530,276.4,ATM Withdrawal,3,Desktop,Paris,1,1170,58,Cash,0
+T117,1412,159.73,POS Terminal,14,Desktop,London,0,1877,18,Debit Card,0
+T118,2528,83.2,ATM Withdrawal,1,Mobile,New York,0,1799,2,Credit Card,0
+T119,9393,64.63,Online Purchase,19,Mobile,London,0,1400,73,Crypto,0
+T120,5968,0.98,ATM Withdrawal,8,Desktop,Paris,0,2348,59,Credit Card,0
+T121,7616,41.53,Online Purchase,1,Desktop,Tokyo,1,330,2,Debit Card,0
+T122,4417,161.72,ATM Withdrawal,17,Mobile,New York,0,2563,93,Debit Card,0
+T123,6989,111.66,POS Terminal,21,Desktop,Tokyo,1,1999,5,Cash,0
+T124,9672,478.87,Online Purchase,0,Desktop,Paris,3,2363,20,Cash,1
+T125,2349,542.52,POS Terminal,1,Mobile,Paris,5,2147,13,Credit Card,1
+T126,2828,141.13,Online Purchase,14,Tablet,Tokyo,0,2319,69,Crypto,0
+T127,1604,400.02,POS Terminal,12,Tablet,New York,9,969,26,Credit Card,1
+T128,6622,39.06,POS Terminal,9,Mobile,Paris,0,429,78,Credit Card,0
+T129,6881,301.32,Online Purchase,21,Desktop,New York,1,3034,49,Crypto,0
+T130,4324,5.88,ATM Withdrawal,9,Mobile,London,1,478,53,Debit Card,0
+T131,3190,102.44,Online Purchase,7,Mobile,Paris,0,1203,35,Debit Card,0
+T132,5887,22.94,Online Purchase,21,Mobile,Paris,0,724,56,Crypto,0
+T133,6977,129.19,Online Purchase,1,Desktop,Paris,1,1998,98,Credit Card,0
+T134,2687,23.97,Online Purchase,1,Desktop,San Francisco,0,1421,28,Cash,0
+T135,9755,23.12,POS Terminal,3,Mobile,New York,0,2722,10,Crypto,0
+T136,4304,5.28,POS Terminal,11,Mobile,San Francisco,0,192,47,Cash,0
+T137,7619,32.41,POS Terminal,5,Desktop,New York,0,434,9,Crypto,0
+T138,5748,206.69,ATM Withdrawal,20,Mobile,New York,0,3497,69,Debit Card,0
+T139,7544,83.71,ATM Withdrawal,12,Mobile,Tokyo,1,3040,12,Debit Card,0
+T140,1523,31.83,POS Terminal,4,Mobile,Paris,1,2680,79,Crypto,0
+T141,3327,117.86,Online Purchase,2,Desktop,Paris,1,1830,27,Crypto,0
+T142,4579,73.21,POS Terminal,20,Desktop,London,0,3243,38,Debit Card,0
+T143,9691,3.11,POS Terminal,13,Mobile,New York,1,3020,58,Debit Card,0
+T144,8330,131.52,POS Terminal,9,Tablet,Paris,0,1224,29,Debit Card,0
+T145,6592,28.15,POS Terminal,12,Desktop,New York,1,480,59,Credit Card,0
+T146,6539,43.19,POS Terminal,8,Mobile,Paris,0,469,26,Crypto,0
+T147,1984,217.69,Online Purchase,21,Mobile,Tokyo,1,1503,60,Credit Card,0
+T148,2365,7.49,ATM Withdrawal,8,Mobile,Tokyo,1,215,82,Debit Card,0
+T149,7971,83.41,POS Terminal,10,Tablet,London,0,2735,73,Crypto,0
+T150,5980,5.34,POS Terminal,3,Mobile,New York,1,2663,5,Debit Card,0
+T151,1009,271.62,POS Terminal,6,Desktop,London,1,3441,42,Cash,0
+T152,5548,217.14,Online Purchase,7,Mobile,New York,0,3513,85,Credit Card,0
+T153,6644,121.22,POS Terminal,14,Tablet,San Francisco,0,874,48,Crypto,0
+T154,1009,50.97,Online Purchase,8,Tablet,Paris,0,1750,91,Crypto,0
+T155,8043,92.49,POS Terminal,8,Desktop,Tokyo,1,3646,65,Credit Card,0
+T156,4486,49.61,Online Purchase,5,Desktop,San Francisco,0,3204,55,Credit Card,0
+T157,2306,34.07,ATM Withdrawal,13,Mobile,Tokyo,0,3091,92,Credit Card,0
+T158,3443,55.53,POS Terminal,8,Desktop,San Francisco,1,318,90,Debit Card,0
+T159,3454,66.83,Online Purchase,11,Tablet,Paris,1,2794,23,Cash,0
+T160,7981,94.25,Online Purchase,14,Tablet,London,0,156,55,Crypto,0
+T161,3136,36.34,ATM Withdrawal,7,Desktop,London,1,2559,5,Debit Card,0
+T162,5225,36.14,ATM Withdrawal,16,Desktop,New York,1,908,69,Crypto,0
+T163,2248,198.06,ATM Withdrawal,2,Desktop,New York,0,2437,5,Debit Card,0
+T164,8987,143.14,POS Terminal,17,Tablet,Tokyo,1,1303,86,Credit Card,0
+T165,3062,20.02,Online Purchase,14,Desktop,San Francisco,1,398,71,Crypto,0
+T166,9666,8.92,ATM Withdrawal,4,Mobile,San Francisco,1,2028,40,Cash,0
+T167,5612,16.49,Online Purchase,18,Desktop,Tokyo,1,2049,88,Debit Card,0
+T168,1770,107.25,POS Terminal,2,Mobile,Tokyo,0,580,83,Crypto,0
+T169,5858,152.5,Online Purchase,17,Mobile,Paris,1,778,96,Credit Card,0
+T170,3180,25.78,ATM Withdrawal,23,Mobile,London,1,3130,26,Crypto,0
+T171,8421,106.28,ATM Withdrawal,16,Desktop,Paris,0,1927,76,Credit Card,0
+T172,5804,13.02,POS Terminal,0,Tablet,Tokyo,0,707,58,Debit Card,0
+T173,7303,224.53,ATM Withdrawal,5,Mobile,London,1,2831,36,Crypto,0
+T174,9800,122.27,ATM Withdrawal,3,Mobile,San Francisco,0,1937,36,Credit Card,0
+T175,7986,43.85,ATM Withdrawal,1,Tablet,San Francisco,0,2022,48,Crypto,0
+T176,3747,6.94,ATM Withdrawal,1,Mobile,Paris,1,643,78,Credit Card,0
+T177,4374,51.78,Online Purchase,20,Tablet,London,0,231,92,Crypto,0
+T178,5199,145.75,ATM Withdrawal,20,Desktop,New York,0,2260,72,Crypto,0
+T179,8994,30.42,ATM Withdrawal,20,Tablet,Tokyo,1,2571,7,Crypto,0
+T180,9716,113.33,ATM Withdrawal,20,Tablet,New York,0,530,25,Credit Card,0
+T181,5735,48.5,ATM Withdrawal,13,Tablet,Paris,0,2903,58,Debit Card,0
+T182,5544,112.86,ATM Withdrawal,6,Mobile,Tokyo,0,19,29,Debit Card,0
+T183,3733,198.14,ATM Withdrawal,14,Desktop,San Francisco,0,1962,77,Crypto,0
+T184,4177,27.12,Online Purchase,21,Mobile,London,0,1169,39,Cash,0
+T185,5777,162.47,POS Terminal,13,Tablet,London,0,2534,13,Cash,0
+T186,1154,30.08,Online Purchase,23,Desktop,Tokyo,0,2105,92,Cash,0
+T187,1728,1.17,Online Purchase,4,Desktop,New York,0,2285,21,Debit Card,0
+T188,3105,355.42,ATM Withdrawal,12,Desktop,Tokyo,0,2416,26,Cash,0
+T189,4394,89.88,POS Terminal,10,Desktop,San Francisco,1,1996,48,Cash,0
+T190,9154,55.38,Online Purchase,5,Tablet,Tokyo,0,1103,38,Credit Card,0
+T191,8280,68.42,ATM Withdrawal,18,Mobile,Paris,1,3343,53,Credit Card,0
+T192,9945,95.88,ATM Withdrawal,5,Mobile,San Francisco,1,3427,22,Credit Card,0
+T193,4005,228.33,POS Terminal,20,Desktop,Tokyo,0,567,6,Credit Card,0
+T194,7898,6.43,POS Terminal,4,Desktop,Tokyo,1,586,41,Debit Card,0
+T195,3806,65.51,Online Purchase,9,Tablet,San Francisco,1,1256,27,Crypto,0
+T196,8941,41.74,Online Purchase,18,Desktop,Paris,0,3556,27,Cash,0
+T197,5496,55.82,POS Terminal,17,Desktop,Paris,1,2264,90,Cash,0
+T198,8357,15.37,ATM Withdrawal,12,Mobile,San Francisco,0,2384,78,Crypto,0
+T199,7233,59.85,POS Terminal,0,Desktop,Paris,0,3337,30,Crypto,0
+T200,1666,6.22,ATM Withdrawal,19,Desktop,London,1,92,14,Cash,0
+T201,6104,11.09,Online Purchase,10,Tablet,New York,0,255,31,Debit Card,0
+T202,5636,245.82,Online Purchase,16,Tablet,Paris,1,3090,54,Crypto,0
+T203,2184,19.61,ATM Withdrawal,15,Mobile,New York,0,2017,35,Debit Card,0
+T204,5021,186.02,Online Purchase,1,Tablet,New York,1,2380,77,Credit Card,0
+T205,3931,28.72,ATM Withdrawal,7,Mobile,Paris,1,2167,21,Debit Card,0
+T206,3082,159.23,POS Terminal,0,Mobile,New York,1,255,88,Cash,0
+T207,4854,17.53,Online Purchase,15,Tablet,San Francisco,1,3258,37,Credit Card,0
+T208,8002,0.58,Online Purchase,9,Mobile,London,0,1217,23,Debit Card,0
+T209,7938,416.06,ATM Withdrawal,14,Tablet,New York,0,2644,37,Cash,0
+T210,1537,89.75,ATM Withdrawal,14,Mobile,London,1,289,58,Cash,0
+T211,9150,92.03,Online Purchase,19,Mobile,Paris,1,1177,73,Debit Card,0
+T212,4766,96.27,Online Purchase,3,Mobile,Tokyo,1,2869,2,Crypto,0
+T213,5451,175.76,POS Terminal,3,Desktop,London,0,2023,82,Credit Card,0
+T214,4391,72.5,ATM Withdrawal,19,Mobile,San Francisco,0,1969,20,Cash,0
+T215,8858,32.03,Online Purchase,17,Mobile,Paris,1,1536,37,Crypto,0
+T216,2191,127.01,Online Purchase,16,Mobile,Tokyo,1,1420,80,Credit Card,0
+T217,7949,57.2,ATM Withdrawal,12,Mobile,London,0,1152,79,Cash,0
+T218,8916,177.33,ATM Withdrawal,16,Mobile,New York,0,538,90,Credit Card,0
+T219,8190,202.6,ATM Withdrawal,2,Mobile,Paris,1,3058,79,Crypto,0
+T220,6917,39.52,POS Terminal,10,Mobile,New York,0,1626,97,Cash,0
+T221,2256,44.51,POS Terminal,17,Tablet,Paris,1,2342,13,Debit Card,0
+T222,8860,79.32,ATM Withdrawal,21,Mobile,New York,0,1205,33,Cash,0
+T223,8026,275.84,Online Purchase,3,Tablet,San Francisco,1,2974,43,Crypto,0
+T224,7941,287.81,Online Purchase,20,Tablet,Tokyo,9,2847,8,Crypto,1
+T225,8147,53.47,POS Terminal,6,Desktop,New York,0,503,90,Debit Card,0
+T226,7600,68.75,ATM Withdrawal,8,Tablet,London,0,3474,96,Crypto,0
+T227,1255,4.01,ATM Withdrawal,14,Desktop,Tokyo,1,3492,60,Cash,0
+T228,6249,9.61,Online Purchase,4,Desktop,San Francisco,1,3339,54,Crypto,0
+T229,4376,89.88,ATM Withdrawal,10,Desktop,London,1,919,44,Cash,0
+T230,9017,12.81,ATM Withdrawal,19,Desktop,New York,1,3477,28,Debit Card,0
+T231,8943,126.44,POS Terminal,3,Desktop,Paris,0,1043,64,Credit Card,0
+T232,3923,4.09,ATM Withdrawal,21,Mobile,Tokyo,1,3135,52,Debit Card,0
+T233,8266,77.94,POS Terminal,7,Mobile,San Francisco,0,2666,81,Credit Card,0
+T234,8270,252.39,ATM Withdrawal,9,Mobile,San Francisco,0,3036,96,Credit Card,0
+T235,4072,243.46,ATM Withdrawal,21,Mobile,Tokyo,1,3100,33,Credit Card,0
+T236,6486,292.09,POS Terminal,3,Tablet,London,0,3609,99,Debit Card,0
+T237,2994,152.34,Online Purchase,14,Desktop,New York,0,2427,11,Debit Card,0
+T238,8641,93.42,ATM Withdrawal,4,Mobile,London,0,2090,46,Cash,0
+T239,2542,68.95,ATM Withdrawal,10,Desktop,Tokyo,1,307,49,Debit Card,0
+T240,1728,9.2,Online Purchase,0,Tablet,New York,0,256,58,Debit Card,0
+T241,5070,39.1,Online Purchase,17,Desktop,London,1,2746,43,Credit Card,0
+T242,2081,205.21,POS Terminal,12,Desktop,Tokyo,1,3254,16,Debit Card,0
+T243,7031,0.76,ATM Withdrawal,22,Tablet,Tokyo,0,1849,6,Cash,0
+T244,3479,8.6,Online Purchase,2,Tablet,Paris,1,2687,39,Credit Card,0
+T245,3489,101.76,Online Purchase,20,Desktop,Tokyo,0,936,2,Cash,0
+T246,1922,56.65,Online Purchase,6,Tablet,San Francisco,1,816,50,Cash,0
+T247,3504,91.63,Online Purchase,0,Tablet,Paris,0,1960,29,Debit Card,0
+T248,9527,413.38,ATM Withdrawal,12,Desktop,San Francisco,1,329,4,Credit Card,0
+T249,8806,46.63,ATM Withdrawal,15,Mobile,San Francisco,1,738,92,Credit Card,0
+T250,3143,27.71,POS Terminal,20,Tablet,Tokyo,1,68,73,Cash,0
+T251,2986,35.29,ATM Withdrawal,12,Mobile,New York,1,516,31,Crypto,0
+T252,1928,239.73,Online Purchase,5,Desktop,San Francisco,0,3585,57,Cash,0
+T253,7938,67.11,Online Purchase,9,Tablet,Tokyo,0,3116,59,Crypto,0
+T254,3593,13.0,ATM Withdrawal,2,Desktop,San Francisco,0,1554,2,Credit Card,0
+T255,9865,11.27,ATM Withdrawal,20,Desktop,London,0,1141,83,Crypto,0
+T256,4104,15.1,Online Purchase,18,Mobile,San Francisco,1,1960,11,Crypto,0
+T257,4373,253.64,POS Terminal,3,Tablet,New York,0,416,51,Debit Card,0
+T258,4354,95.04,Online Purchase,17,Mobile,Paris,0,2604,21,Credit Card,0
+T259,3693,18.19,POS Terminal,18,Tablet,Paris,1,1758,94,Crypto,0
+T260,7738,473.94,Online Purchase,15,Mobile,New York,1,2885,64,Debit Card,0
+T261,7166,95.51,ATM Withdrawal,23,Mobile,San Francisco,1,2170,49,Crypto,0
+T262,2810,46.37,POS Terminal,10,Mobile,New York,0,2987,97,Debit Card,0
+T263,6541,114.01,ATM Withdrawal,14,Desktop,Tokyo,0,3353,45,Crypto,0
+T264,3975,169.19,Online Purchase,4,Desktop,Paris,1,2780,41,Credit Card,0
+T265,2619,97.71,ATM Withdrawal,2,Desktop,Tokyo,0,2481,46,Debit Card,0
+T266,9050,24.62,POS Terminal,20,Tablet,New York,1,2953,46,Cash,0
+T267,6115,118.9,Online Purchase,4,Tablet,Tokyo,0,85,26,Credit Card,0
+T268,9173,123.22,POS Terminal,16,Desktop,New York,1,3069,25,Cash,0
+T269,7800,149.47,Online Purchase,21,Tablet,San Francisco,6,1078,68,Cash,1
+T270,5360,22.33,Online Purchase,8,Tablet,Paris,1,3384,4,Credit Card,0
+T271,1956,27.28,POS Terminal,9,Tablet,London,1,1462,95,Debit Card,0
+T272,2931,97.0,ATM Withdrawal,12,Tablet,New York,1,3482,54,Credit Card,0
+T273,2693,54.06,Online Purchase,3,Tablet,New York,0,1318,8,Crypto,0
+T274,7736,31.21,Online Purchase,23,Tablet,San Francisco,1,1752,50,Credit Card,0
+T275,5784,109.92,Online Purchase,10,Mobile,Paris,1,3487,94,Debit Card,0
+T276,8901,204.6,Online Purchase,16,Tablet,London,0,55,26,Crypto,0
+T277,3243,96.65,ATM Withdrawal,22,Desktop,San Francisco,0,88,46,Cash,0
+T278,1466,60.23,Online Purchase,22,Mobile,Paris,1,2586,21,Debit Card,0
+T279,4531,45.85,POS Terminal,14,Tablet,San Francisco,0,2043,99,Crypto,0
+T280,8543,37.16,ATM Withdrawal,8,Desktop,Tokyo,0,2544,22,Crypto,0
+T281,7777,10.69,Online Purchase,8,Desktop,San Francisco,0,1848,23,Crypto,0
+T282,8098,3.45,Online Purchase,2,Mobile,Tokyo,0,2828,99,Cash,0
+T283,5719,134.11,ATM Withdrawal,19,Mobile,San Francisco,1,42,72,Crypto,0
+T284,5107,14.07,POS Terminal,23,Desktop,New York,0,1064,65,Crypto,0
+T285,7809,25.89,ATM Withdrawal,4,Desktop,Tokyo,0,998,67,Credit Card,0
+T286,5234,109.34,POS Terminal,6,Tablet,London,0,920,85,Crypto,0
+T287,1126,1.11,POS Terminal,19,Desktop,Paris,0,3570,14,Crypto,0
+T288,2460,58.65,ATM Withdrawal,4,Mobile,Tokyo,1,3217,75,Credit Card,0
+T289,9053,29.86,ATM Withdrawal,15,Desktop,Paris,0,2107,9,Crypto,0
+T290,2663,92.42,POS Terminal,4,Mobile,London,0,1095,80,Crypto,0
+T291,6258,47.75,POS Terminal,4,Tablet,Tokyo,0,1953,57,Cash,0
+T292,1854,160.65,Online Purchase,6,Desktop,New York,0,1178,95,Credit Card,0
+T293,4177,53.81,ATM Withdrawal,21,Tablet,Paris,1,3558,79,Debit Card,0
+T294,4636,41.47,ATM Withdrawal,19,Desktop,San Francisco,1,3147,69,Crypto,0
+T295,6765,50.86,Online Purchase,3,Mobile,Paris,0,2457,3,Crypto,0
+T296,4419,107.55,POS Terminal,2,Tablet,Paris,1,3372,60,Crypto,0
+T297,2998,3.17,POS Terminal,9,Mobile,Paris,1,3141,26,Credit Card,0
+T298,4763,68.59,POS Terminal,1,Desktop,New York,0,1411,53,Cash,0
+T299,2707,14.71,POS Terminal,14,Tablet,New York,0,1642,39,Cash,0
+T300,3568,223.19,POS Terminal,20,Desktop,New York,0,1585,41,Cash,0
+T301,9662,148.49,POS Terminal,15,Mobile,San Francisco,1,2247,41,Cash,0
+T302,4345,55.12,ATM Withdrawal,20,Mobile,New York,1,373,12,Credit Card,0
+T303,2075,1198.79,POS Terminal,3,Mobile,New York,7,3614,82,Debit Card,1
+T304,4157,73.17,ATM Withdrawal,0,Mobile,London,1,123,28,Debit Card,0
+T305,4556,6.8,ATM Withdrawal,12,Tablet,Paris,1,1070,77,Crypto,0
+T306,4507,47.14,POS Terminal,8,Mobile,London,0,3076,33,Credit Card,0
+T307,5268,66.68,POS Terminal,14,Tablet,Paris,1,772,5,Debit Card,0
+T308,9838,60.38,Online Purchase,16,Desktop,New York,1,2916,66,Cash,0
+T309,2625,154.6,ATM Withdrawal,9,Tablet,London,0,325,91,Crypto,0
+T310,2484,85.92,ATM Withdrawal,13,Mobile,New York,1,3394,38,Cash,0
+T311,1512,363.02,POS Terminal,12,Desktop,Tokyo,1,3085,15,Crypto,0
+T312,1863,80.78,Online Purchase,18,Tablet,Tokyo,0,78,94,Crypto,0
+T313,7316,192.68,Online Purchase,11,Desktop,London,0,2907,62,Cash,0
+T314,8561,440.51,ATM Withdrawal,18,Mobile,Paris,1,2991,42,Crypto,0
+T315,8408,177.04,POS Terminal,14,Mobile,London,0,3411,64,Crypto,0
+T316,4744,26.74,POS Terminal,8,Tablet,Tokyo,0,419,99,Crypto,0
+T317,2976,10.06,Online Purchase,3,Desktop,New York,1,3190,22,Credit Card,0
+T318,6977,1.86,ATM Withdrawal,16,Tablet,Tokyo,0,899,22,Crypto,0
+T319,8494,62.11,ATM Withdrawal,16,Tablet,London,1,101,58,Cash,0
+T320,4581,7.81,Online Purchase,14,Desktop,Tokyo,1,3365,92,Crypto,0
+T321,5164,2.6,Online Purchase,11,Mobile,Paris,1,2195,18,Cash,0
+T322,9096,8.45,POS Terminal,4,Tablet,San Francisco,0,1918,93,Crypto,0
+T323,7801,205.4,ATM Withdrawal,12,Desktop,London,1,2425,42,Cash,0
+T324,8239,50.07,Online Purchase,19,Desktop,Paris,1,3079,41,Debit Card,0
+T325,4812,8.28,ATM Withdrawal,7,Tablet,Tokyo,0,1105,31,Credit Card,0
+T326,2150,87.27,POS Terminal,0,Desktop,Tokyo,0,2160,59,Debit Card,0
+T327,1404,111.91,Online Purchase,22,Tablet,Paris,1,2576,20,Crypto,0
+T328,5389,107.52,Online Purchase,3,Tablet,London,0,2826,75,Crypto,0
+T329,5499,75.28,Online Purchase,20,Tablet,Tokyo,1,2684,90,Cash,0
+T330,3200,414.04,ATM Withdrawal,18,Tablet,London,1,874,16,Credit Card,0
+T331,8192,204.77,POS Terminal,22,Mobile,Tokyo,1,2416,74,Cash,0
+T332,8734,3.72,POS Terminal,2,Tablet,London,1,1332,99,Debit Card,0
+T333,2686,9.1,ATM Withdrawal,16,Desktop,Paris,1,843,49,Debit Card,0
+T334,1769,246.33,POS Terminal,16,Desktop,London,1,3505,99,Debit Card,0
+T335,6423,98.32,ATM Withdrawal,2,Tablet,London,0,3519,36,Crypto,0
+T336,2167,168.65,POS Terminal,17,Desktop,Paris,1,1066,45,Cash,0
+T337,7970,72.48,Online Purchase,4,Mobile,Paris,1,2756,53,Cash,0
+T338,7327,96.62,ATM Withdrawal,4,Tablet,Tokyo,1,2868,2,Debit Card,0
+T339,5079,151.35,ATM Withdrawal,11,Tablet,Paris,1,3216,17,Debit Card,0
+T340,7541,103.16,Online Purchase,11,Mobile,San Francisco,1,3640,62,Crypto,0
+T341,1189,138.61,ATM Withdrawal,12,Desktop,London,0,1899,13,Cash,0
+T342,2970,19.22,ATM Withdrawal,9,Desktop,London,1,3540,47,Debit Card,0
+T343,7254,144.77,POS Terminal,6,Tablet,Tokyo,1,2269,62,Cash,0
+T344,6293,81.05,Online Purchase,0,Desktop,San Francisco,0,2570,44,Debit Card,0
+T345,8404,2.49,ATM Withdrawal,6,Tablet,Tokyo,0,2664,90,Crypto,0
+T346,7617,24.94,Online Purchase,10,Tablet,New York,1,1282,59,Cash,0
+T347,3026,261.97,ATM Withdrawal,1,Tablet,New York,1,2045,69,Cash,0
+T348,9306,115.7,Online Purchase,14,Desktop,London,1,2625,36,Cash,0
+T349,2843,64.29,Online Purchase,18,Desktop,San Francisco,0,2154,43,Cash,0
+T350,8790,59.74,Online Purchase,4,Tablet,San Francisco,1,2035,55,Crypto,0
+T351,2645,320.83,Online Purchase,9,Tablet,San Francisco,0,2262,20,Credit Card,0
+T352,2571,4.04,Online Purchase,15,Mobile,Tokyo,1,990,80,Credit Card,0
+T353,8350,311.28,ATM Withdrawal,20,Tablet,San Francisco,1,3338,70,Debit Card,0
+T354,6031,16.26,Online Purchase,8,Mobile,San Francisco,1,657,62,Crypto,0
+T355,9006,54.72,ATM Withdrawal,21,Tablet,Tokyo,0,3358,70,Credit Card,0
+T356,3048,10.17,Online Purchase,5,Desktop,Tokyo,1,2300,87,Cash,0
+T357,7374,90.98,ATM Withdrawal,8,Desktop,London,1,1997,82,Credit Card,0
+T358,1395,14.24,ATM Withdrawal,21,Mobile,London,1,2572,41,Credit Card,0
+T359,3898,12.37,ATM Withdrawal,22,Mobile,London,0,1790,26,Credit Card,0
+T360,8577,210.35,Online Purchase,18,Tablet,New York,0,1426,67,Crypto,0
+T361,5911,26.61,ATM Withdrawal,19,Desktop,New York,0,1330,66,Cash,0
+T362,7941,78.63,POS Terminal,22,Mobile,London,0,2440,33,Credit Card,0
+T363,7293,174.76,Online Purchase,9,Tablet,London,0,436,87,Crypto,0
+T364,6622,108.68,Online Purchase,13,Desktop,New York,3,2313,78,Credit Card,1
+T365,7528,44.78,ATM Withdrawal,3,Mobile,Paris,1,889,93,Crypto,0
+T366,8939,267.29,Online Purchase,18,Mobile,Tokyo,1,1492,50,Credit Card,0
+T367,9967,65.69,ATM Withdrawal,19,Tablet,Tokyo,0,1167,53,Debit Card,0
+T368,1202,206.31,ATM Withdrawal,4,Desktop,London,1,3598,11,Credit Card,0
+T369,2585,2.57,Online Purchase,12,Tablet,New York,0,2490,69,Debit Card,0
+T370,5946,122.58,POS Terminal,14,Desktop,New York,0,878,14,Crypto,0
+T371,6334,8.52,ATM Withdrawal,9,Mobile,Paris,1,3173,78,Crypto,0
+T372,7376,125.93,ATM Withdrawal,2,Mobile,Tokyo,0,3589,9,Credit Card,0
+T373,4596,90.26,Online Purchase,4,Mobile,Tokyo,1,1041,60,Crypto,0
+T374,6449,47.77,ATM Withdrawal,23,Mobile,Tokyo,0,3368,46,Crypto,0
+T375,6348,58.93,Online Purchase,10,Tablet,Paris,1,561,25,Cash,0
+T376,3824,174.91,ATM Withdrawal,15,Tablet,San Francisco,0,1071,31,Cash,0
+T377,6373,24.34,ATM Withdrawal,15,Mobile,San Francisco,1,3535,89,Cash,0
+T378,6575,64.64,ATM Withdrawal,21,Desktop,Tokyo,0,2667,61,Credit Card,0
+T379,1224,117.12,ATM Withdrawal,7,Desktop,London,1,641,66,Cash,0
+T380,3782,101.18,Online Purchase,12,Mobile,London,0,2530,7,Cash,0
+T381,6986,174.11,Online Purchase,22,Tablet,Tokyo,0,1237,46,Cash,0
+T382,2997,66.76,ATM Withdrawal,11,Mobile,Tokyo,1,2206,22,Cash,0
+T383,5208,22.43,ATM Withdrawal,14,Mobile,Paris,1,3407,46,Credit Card,0
+T384,2838,60.18,ATM Withdrawal,10,Desktop,London,0,3286,49,Cash,0
+T385,4845,143.77,POS Terminal,21,Mobile,New York,7,522,19,Credit Card,1
+T386,8554,130.26,ATM Withdrawal,2,Desktop,San Francisco,1,1033,98,Debit Card,0
+T387,9795,65.65,ATM Withdrawal,6,Desktop,San Francisco,1,45,49,Debit Card,0
+T388,6984,118.73,Online Purchase,4,Desktop,London,1,2542,48,Crypto,0
+T389,6029,19.81,Online Purchase,7,Tablet,Paris,0,3239,30,Cash,0
+T390,5964,18.28,POS Terminal,11,Desktop,London,1,1835,43,Cash,0
+T391,7287,77.54,ATM Withdrawal,14,Desktop,Paris,1,637,31,Cash,0
+T392,9529,50.61,Online Purchase,4,Mobile,London,0,3193,11,Credit Card,0
+T393,6468,68.71,Online Purchase,7,Mobile,Paris,1,1106,38,Crypto,0
+T394,4627,19.96,POS Terminal,10,Tablet,New York,1,251,2,Credit Card,0
+T395,1417,13.37,POS Terminal,15,Mobile,New York,0,2758,68,Credit Card,0
+T396,4818,76.27,ATM Withdrawal,14,Desktop,Paris,1,2657,74,Cash,0
+T397,9002,202.97,POS Terminal,14,Mobile,London,1,1202,36,Credit Card,0
+T398,6142,42.48,ATM Withdrawal,15,Tablet,Tokyo,0,3272,25,Credit Card,0
+T399,1638,4.44,ATM Withdrawal,22,Tablet,New York,1,745,19,Credit Card,0
+T400,2331,39.24,Online Purchase,10,Tablet,Tokyo,0,2652,97,Credit Card,0
+T401,4147,59.04,ATM Withdrawal,11,Desktop,Paris,0,3019,10,Crypto,0
+T402,1635,41.84,Online Purchase,3,Mobile,San Francisco,0,1744,26,Crypto,0
+T403,8112,133.7,POS Terminal,17,Desktop,London,1,1293,18,Crypto,0
+T404,3047,90.48,ATM Withdrawal,12,Mobile,New York,1,2879,46,Crypto,0
+T405,6393,74.32,POS Terminal,20,Mobile,San Francisco,1,2960,52,Debit Card,0
+T406,7677,37.3,ATM Withdrawal,3,Tablet,San Francisco,1,25,10,Debit Card,0
+T407,7611,274.7,Online Purchase,16,Tablet,New York,9,2910,93,Credit Card,1
+T408,3914,82.02,POS Terminal,18,Tablet,Tokyo,1,3481,14,Debit Card,0
+T409,7806,431.72,POS Terminal,3,Mobile,San Francisco,0,616,95,Crypto,0
+T410,7665,16.38,ATM Withdrawal,9,Mobile,Paris,0,3160,26,Debit Card,0
+T411,7190,20.02,POS Terminal,7,Mobile,London,0,1081,98,Crypto,0
+T412,2646,183.17,Online Purchase,5,Mobile,Paris,0,2732,69,Crypto,0
+T413,3967,34.48,ATM Withdrawal,22,Desktop,London,1,2509,54,Debit Card,0
+T414,9680,198.08,Online Purchase,5,Desktop,Paris,0,1109,84,Credit Card,0
+T415,9226,103.28,ATM Withdrawal,23,Mobile,San Francisco,0,2512,12,Cash,0
+T416,6959,146.67,Online Purchase,12,Mobile,Paris,0,710,23,Cash,0
+T417,2154,207.71,Online Purchase,6,Tablet,Paris,1,1675,5,Cash,0
+T418,5854,59.55,ATM Withdrawal,16,Mobile,London,1,49,77,Crypto,0
+T419,7988,158.69,POS Terminal,16,Tablet,London,0,1724,11,Debit Card,0
+T420,4797,24.23,POS Terminal,21,Desktop,Paris,1,326,57,Crypto,0
+T421,4343,2.24,ATM Withdrawal,3,Mobile,Tokyo,1,2939,68,Cash,0
+T422,8320,1149.3,POS Terminal,15,Mobile,New York,0,793,61,Credit Card,1
+T423,2664,4.68,ATM Withdrawal,22,Tablet,Paris,0,1438,79,Cash,0
+T424,6315,397.32,POS Terminal,13,Tablet,Tokyo,1,3114,1,Cash,0
+T425,6535,59.06,Online Purchase,12,Mobile,San Francisco,0,2941,3,Crypto,0
+T426,6854,209.93,Online Purchase,1,Desktop,San Francisco,1,2331,14,Credit Card,0
+T427,7588,439.41,ATM Withdrawal,23,Tablet,Paris,1,1534,92,Debit Card,0
+T428,1793,71.22,Online Purchase,13,Tablet,New York,1,2511,74,Cash,0
+T429,5061,6.76,ATM Withdrawal,12,Tablet,New York,0,774,60,Crypto,0
+T430,4476,372.45,Online Purchase,23,Desktop,Paris,1,1987,14,Debit Card,0
+T431,9338,258.22,Online Purchase,12,Desktop,New York,1,2986,28,Debit Card,0
+T432,8312,64.37,POS Terminal,10,Mobile,Paris,0,2745,70,Credit Card,0
+T433,2679,585.15,Online Purchase,7,Desktop,Tokyo,0,668,82,Cash,0
+T434,1878,110.29,POS Terminal,3,Mobile,London,1,301,71,Credit Card,0
+T435,4896,1034.92,ATM Withdrawal,19,Mobile,New York,1,2171,53,Debit Card,1
+T436,8022,26.35,POS Terminal,13,Mobile,New York,0,1470,85,Credit Card,0
+T437,7776,43.95,Online Purchase,22,Tablet,London,1,1798,53,Cash,0
+T438,7396,53.55,POS Terminal,4,Desktop,London,1,273,89,Debit Card,0
+T439,3797,43.61,POS Terminal,9,Tablet,New York,1,1208,91,Cash,0
+T440,2633,3.04,ATM Withdrawal,23,Tablet,San Francisco,1,3156,8,Credit Card,0
+T441,8863,5.95,ATM Withdrawal,16,Tablet,Tokyo,1,2181,77,Crypto,0
+T442,1125,79.12,Online Purchase,12,Tablet,London,0,315,29,Cash,0
+T443,1698,28.29,POS Terminal,16,Desktop,San Francisco,1,1990,26,Credit Card,0
+T444,7457,13.8,ATM Withdrawal,16,Tablet,Paris,0,177,2,Cash,0
+T445,8629,105.77,POS Terminal,18,Tablet,London,0,2859,40,Credit Card,0
+T446,2062,8.35,ATM Withdrawal,10,Mobile,New York,1,422,9,Cash,0
+T447,1760,167.66,ATM Withdrawal,7,Desktop,Tokyo,0,3627,29,Credit Card,0
+T448,4030,66.91,POS Terminal,8,Desktop,London,1,74,30,Debit Card,0
+T449,3838,6.97,POS Terminal,21,Desktop,Paris,1,57,16,Credit Card,0
+T450,1364,215.59,Online Purchase,12,Desktop,London,1,237,5,Credit Card,0
+T451,6592,98.75,POS Terminal,18,Desktop,New York,1,2852,16,Cash,0
+T452,8576,14.11,Online Purchase,12,Tablet,Tokyo,0,866,3,Credit Card,0
+T453,6565,116.97,POS Terminal,0,Mobile,San Francisco,0,2868,42,Debit Card,0
+T454,9007,484.83,Online Purchase,13,Tablet,Paris,0,2476,20,Credit Card,0
+T455,5212,61.52,Online Purchase,16,Desktop,Tokyo,0,3303,61,Debit Card,0
+T456,6645,17.86,POS Terminal,11,Desktop,Tokyo,0,1174,35,Crypto,0
+T457,7439,27.86,Online Purchase,20,Mobile,San Francisco,1,1358,35,Debit Card,0
+T458,1699,50.46,Online Purchase,17,Tablet,London,1,2008,37,Debit Card,0
+T459,8956,29.68,POS Terminal,18,Mobile,London,1,983,71,Crypto,0
+T460,9766,222.64,ATM Withdrawal,6,Desktop,Tokyo,0,1553,17,Crypto,0
+T461,6779,168.18,POS Terminal,21,Tablet,Tokyo,0,1132,82,Debit Card,0
+T462,7184,57.29,POS Terminal,11,Tablet,New York,0,2330,71,Crypto,0
+T463,5000,15.04,Online Purchase,20,Mobile,London,0,3318,30,Cash,0
+T464,5737,170.98,Online Purchase,7,Tablet,New York,0,2577,48,Credit Card,0
+T465,6232,90.84,ATM Withdrawal,8,Tablet,Paris,1,378,59,Credit Card,0
+T466,1953,20.1,ATM Withdrawal,3,Tablet,New York,1,1797,4,Cash,0
+T467,4709,54.77,Online Purchase,4,Mobile,New York,0,429,45,Debit Card,0
+T468,7190,72.32,Online Purchase,12,Tablet,Tokyo,1,1470,51,Crypto,0
+T469,6301,201.76,ATM Withdrawal,0,Desktop,Paris,0,1657,37,Crypto,0
+T470,9990,295.62,Online Purchase,22,Tablet,San Francisco,1,560,98,Cash,1
+T471,7694,3.77,Online Purchase,16,Desktop,Tokyo,0,2898,2,Crypto,0
+T472,8849,69.75,POS Terminal,16,Tablet,Tokyo,1,177,68,Cash,0
+T473,1860,42.52,ATM Withdrawal,4,Tablet,New York,0,997,74,Crypto,0
+T474,7090,21.79,ATM Withdrawal,3,Desktop,London,0,262,22,Debit Card,0
+T475,9815,156.41,POS Terminal,1,Mobile,Paris,0,2355,10,Debit Card,0
+T476,7891,117.91,Online Purchase,6,Desktop,San Francisco,0,1553,32,Cash,0
+T477,4266,261.78,ATM Withdrawal,17,Desktop,Tokyo,0,1557,99,Cash,0
+T478,8587,60.74,ATM Withdrawal,1,Tablet,New York,0,1261,66,Cash,0
+T479,6237,138.49,ATM Withdrawal,8,Tablet,Paris,1,1821,11,Crypto,0
+T480,8253,60.04,ATM Withdrawal,21,Tablet,Tokyo,0,2637,41,Crypto,0
+T481,7172,22.26,POS Terminal,21,Tablet,New York,0,804,64,Cash,0
+T482,5297,160.9,POS Terminal,21,Desktop,San Francisco,0,3305,97,Credit Card,0
+T483,2908,44.65,Online Purchase,2,Mobile,San Francisco,1,2940,2,Cash,0
+T484,9669,337.62,ATM Withdrawal,7,Tablet,San Francisco,0,3351,88,Credit Card,0
+T485,7038,489.07,Online Purchase,5,Desktop,San Francisco,0,3283,88,Credit Card,0
+T486,4735,73.2,ATM Withdrawal,16,Mobile,New York,0,2244,53,Cash,0
+T487,7283,76.75,POS Terminal,6,Desktop,New York,0,1312,86,Debit Card,0
+T488,8574,207.06,POS Terminal,15,Mobile,San Francisco,1,1158,44,Cash,0
+T489,1137,110.33,POS Terminal,3,Mobile,San Francisco,0,2527,38,Debit Card,0
+T490,6997,96.19,POS Terminal,21,Desktop,Paris,1,2254,26,Debit Card,0
+T491,7229,102.71,Online Purchase,8,Mobile,London,1,3626,58,Credit Card,0
+T492,5736,26.14,Online Purchase,1,Desktop,San Francisco,1,19,64,Debit Card,0
+T493,2120,57.89,POS Terminal,22,Desktop,San Francisco,1,2726,76,Cash,0
+T494,9419,182.43,Online Purchase,6,Desktop,Tokyo,3,1778,80,Cash,1
+T495,8099,46.73,POS Terminal,18,Desktop,London,1,3338,60,Credit Card,0
+T496,8721,245.69,ATM Withdrawal,18,Mobile,Tokyo,0,1207,5,Credit Card,0
+T497,9754,289.56,ATM Withdrawal,22,Desktop,Tokyo,1,1580,71,Crypto,0
+T498,8409,4.25,Online Purchase,23,Mobile,London,0,3065,11,Debit Card,0
+T499,7819,176.54,POS Terminal,5,Tablet,San Francisco,0,927,69,Cash,0
+T500,2887,27.9,Online Purchase,14,Desktop,New York,1,2267,12,Cash,0
+T501,7514,66.99,Online Purchase,4,Desktop,Tokyo,0,688,23,Credit Card,0
+T502,5869,99.92,POS Terminal,2,Tablet,New York,0,2963,94,Crypto,0
+T503,4124,178.46,POS Terminal,8,Tablet,London,0,3236,24,Cash,0
+T504,4561,80.31,ATM Withdrawal,13,Desktop,London,0,2796,12,Debit Card,0
+T505,8196,14.75,Online Purchase,22,Tablet,New York,1,2604,17,Cash,0
+T506,5086,377.96,Online Purchase,2,Mobile,San Francisco,0,802,51,Debit Card,1
+T507,5452,31.92,POS Terminal,21,Tablet,London,0,282,7,Credit Card,0
+T508,9549,7.63,Online Purchase,17,Mobile,London,0,247,2,Cash,0
+T509,1536,310.86,POS Terminal,2,Desktop,Tokyo,0,1076,19,Credit Card,0
+T510,1064,87.48,ATM Withdrawal,11,Desktop,Paris,0,620,66,Debit Card,0
+T511,5820,266.78,ATM Withdrawal,1,Desktop,Paris,0,1503,32,Cash,0
+T512,3708,39.26,POS Terminal,4,Tablet,San Francisco,1,1543,33,Debit Card,0
+T513,5495,181.41,POS Terminal,3,Tablet,Tokyo,1,1782,54,Credit Card,0
+T514,4472,62.27,Online Purchase,10,Mobile,New York,1,3517,6,Cash,0
+T515,7655,201.96,Online Purchase,10,Tablet,San Francisco,0,882,52,Credit Card,0
+T516,3976,186.14,POS Terminal,15,Desktop,Tokyo,0,214,67,Cash,0
+T517,7265,25.44,ATM Withdrawal,2,Mobile,New York,0,1972,83,Cash,0
+T518,6442,219.6,Online Purchase,3,Tablet,London,0,1017,91,Cash,0
+T519,9175,350.36,POS Terminal,7,Mobile,London,0,165,25,Cash,0
+T520,2605,21.3,POS Terminal,22,Tablet,New York,1,2472,67,Debit Card,0
+T521,6263,755.89,Online Purchase,2,Desktop,San Francisco,4,1568,75,Credit Card,1
+T522,3502,18.33,Online Purchase,1,Mobile,London,1,99,12,Crypto,0
+T523,7102,25.42,ATM Withdrawal,11,Desktop,London,0,825,93,Credit Card,0
+T524,9389,69.83,ATM Withdrawal,19,Mobile,Paris,1,960,54,Crypto,0
+T525,1600,163.95,ATM Withdrawal,0,Desktop,London,1,1062,1,Cash,0
+T526,6895,63.0,ATM Withdrawal,7,Tablet,Tokyo,1,86,64,Credit Card,0
+T527,6109,30.09,ATM Withdrawal,22,Tablet,New York,0,3251,25,Debit Card,0
+T528,8392,89.22,Online Purchase,0,Desktop,London,0,1173,64,Debit Card,0
+T529,8667,2.62,ATM Withdrawal,23,Mobile,Paris,0,2283,69,Credit Card,0
+T530,2015,335.58,Online Purchase,21,Desktop,San Francisco,0,1660,18,Credit Card,0
+T531,5777,136.07,POS Terminal,21,Mobile,New York,1,194,22,Crypto,0
+T532,8035,12.53,Online Purchase,20,Desktop,London,1,3340,18,Debit Card,0
+T533,3832,13.66,ATM Withdrawal,11,Tablet,Tokyo,0,1546,60,Credit Card,0
+T534,8489,76.13,Online Purchase,19,Tablet,Paris,1,14,21,Credit Card,0
+T535,3539,155.92,ATM Withdrawal,14,Desktop,San Francisco,0,221,82,Debit Card,0
+T536,5433,54.71,Online Purchase,22,Mobile,New York,1,1550,52,Cash,0
+T537,7287,4.02,ATM Withdrawal,13,Mobile,San Francisco,0,634,91,Cash,0
+T538,6585,36.71,ATM Withdrawal,6,Desktop,Tokyo,1,916,89,Cash,0
+T539,6530,108.97,POS Terminal,10,Tablet,New York,0,2405,91,Credit Card,0
+T540,2214,99.85,POS Terminal,9,Desktop,Tokyo,0,2636,76,Debit Card,0
+T541,3731,160.87,POS Terminal,19,Tablet,San Francisco,1,2135,70,Credit Card,0
+T542,4267,67.65,ATM Withdrawal,11,Desktop,Paris,1,26,82,Debit Card,0
+T543,9717,302.42,POS Terminal,23,Tablet,San Francisco,0,3395,82,Cash,0
+T544,6342,212.09,ATM Withdrawal,3,Desktop,Paris,0,307,38,Crypto,0
+T545,5780,107.43,Online Purchase,23,Desktop,Paris,1,596,74,Debit Card,0
+T546,7833,3.16,Online Purchase,21,Mobile,Tokyo,0,1541,77,Cash,0
+T547,6919,96.39,Online Purchase,20,Tablet,New York,1,2136,58,Cash,0
+T548,9659,39.21,ATM Withdrawal,14,Tablet,San Francisco,0,1861,65,Cash,0
+T549,2757,230.28,Online Purchase,2,Mobile,Tokyo,0,238,48,Crypto,0
+T550,7235,197.89,POS Terminal,6,Mobile,Tokyo,0,2609,67,Cash,0
+T551,3205,20.63,ATM Withdrawal,16,Desktop,London,0,1587,9,Crypto,0
+T552,9152,18.39,ATM Withdrawal,3,Desktop,London,1,1346,80,Credit Card,0
+T553,2531,32.13,ATM Withdrawal,6,Tablet,Tokyo,1,1222,29,Debit Card,0
+T554,6463,170.07,Online Purchase,21,Tablet,New York,0,1164,63,Debit Card,0
+T555,9195,40.5,ATM Withdrawal,20,Mobile,New York,0,3218,21,Credit Card,0
+T556,3961,146.22,Online Purchase,21,Mobile,San Francisco,1,460,37,Cash,0
+T557,2853,40.68,ATM Withdrawal,23,Mobile,New York,0,2629,38,Crypto,0
+T558,3745,28.6,ATM Withdrawal,17,Desktop,London,0,1192,44,Crypto,0
+T559,1606,528.0,POS Terminal,22,Desktop,London,1,1406,36,Crypto,0
+T560,9120,119.17,Online Purchase,5,Tablet,Tokyo,0,1105,9,Credit Card,0
+T561,4517,7.2,POS Terminal,8,Desktop,New York,1,204,65,Credit Card,0
+T562,1663,24.2,POS Terminal,9,Tablet,Paris,0,443,27,Crypto,0
+T563,1232,118.79,ATM Withdrawal,15,Tablet,London,1,575,80,Credit Card,0
+T564,5324,77.66,POS Terminal,16,Desktop,London,1,2244,9,Debit Card,0
+T565,5289,62.59,ATM Withdrawal,3,Desktop,San Francisco,0,529,17,Debit Card,0
+T566,6401,128.86,ATM Withdrawal,20,Mobile,London,1,1397,87,Credit Card,0
+T567,3393,53.37,Online Purchase,0,Tablet,Paris,0,1813,52,Cash,0
+T568,9705,761.48,ATM Withdrawal,5,Mobile,San Francisco,3,3459,70,Cash,1
+T569,8560,24.87,POS Terminal,16,Mobile,New York,0,343,5,Credit Card,0
+T570,1235,30.53,POS Terminal,16,Tablet,New York,1,103,99,Credit Card,0
+T571,8970,153.72,POS Terminal,11,Desktop,Tokyo,0,2648,54,Crypto,0
+T572,1504,97.54,Online Purchase,13,Mobile,Paris,1,3408,30,Crypto,0
+T573,8400,83.83,POS Terminal,3,Mobile,New York,1,2998,83,Cash,0
+T574,6699,43.79,ATM Withdrawal,3,Desktop,Paris,1,3029,80,Credit Card,0
+T575,3141,118.31,ATM Withdrawal,20,Mobile,New York,1,3020,71,Debit Card,0
+T576,3116,571.29,ATM Withdrawal,4,Mobile,London,1,990,24,Credit Card,0
+T577,7910,180.14,POS Terminal,22,Mobile,San Francisco,0,2178,72,Cash,0
+T578,5892,7.6,POS Terminal,12,Desktop,Paris,0,2745,48,Cash,0
+T579,6588,125.21,Online Purchase,4,Mobile,Tokyo,0,570,43,Credit Card,0
+T580,3790,105.39,Online Purchase,14,Desktop,London,0,2832,95,Crypto,0
+T581,6052,199.77,Online Purchase,13,Desktop,New York,0,2893,56,Credit Card,0
+T582,3255,2.15,Online Purchase,21,Desktop,New York,0,2568,74,Cash,0
+T583,9837,513.95,ATM Withdrawal,5,Tablet,New York,0,1081,70,Cash,0
+T584,4072,79.4,POS Terminal,9,Tablet,London,0,1603,53,Crypto,0
+T585,8079,11.31,POS Terminal,12,Tablet,Tokyo,1,954,88,Crypto,0
+T586,6788,330.0,ATM Withdrawal,18,Tablet,San Francisco,1,1174,33,Debit Card,0
+T587,5670,371.36,ATM Withdrawal,5,Desktop,Paris,1,1279,57,Crypto,0
+T588,8215,202.85,Online Purchase,15,Mobile,Tokyo,0,1602,70,Cash,0
+T589,4696,57.06,ATM Withdrawal,7,Mobile,San Francisco,1,2141,96,Credit Card,0
+T590,5491,123.46,Online Purchase,8,Tablet,New York,1,1389,32,Credit Card,0
+T591,9958,164.28,Online Purchase,0,Desktop,Paris,1,1038,58,Cash,0
+T592,7949,10.04,ATM Withdrawal,2,Mobile,San Francisco,0,1521,41,Cash,0
+T593,3872,11.62,POS Terminal,7,Tablet,London,0,3635,19,Credit Card,0
+T594,5642,71.89,POS Terminal,1,Tablet,Tokyo,1,1075,58,Crypto,0
+T595,2906,60.11,Online Purchase,21,Desktop,San Francisco,1,849,37,Crypto,0
+T596,3560,59.28,POS Terminal,18,Mobile,London,1,2578,85,Debit Card,0
+T597,3557,65.37,Online Purchase,20,Desktop,Paris,0,1032,15,Debit Card,0
+T598,6618,89.23,ATM Withdrawal,16,Desktop,Tokyo,1,2829,98,Cash,0
+T599,2184,25.34,POS Terminal,10,Desktop,New York,1,756,80,Credit Card,0
+T600,5752,268.87,Online Purchase,15,Desktop,San Francisco,1,2188,65,Debit Card,0
+T601,5658,22.96,ATM Withdrawal,22,Desktop,New York,1,666,17,Cash,0
+T602,8891,88.03,POS Terminal,1,Tablet,San Francisco,1,2959,13,Cash,0
+T603,3193,0.5,POS Terminal,11,Desktop,New York,0,2865,85,Cash,0
+T604,8186,50.57,POS Terminal,12,Mobile,New York,1,3593,2,Crypto,0
+T605,8483,96.01,ATM Withdrawal,5,Desktop,San Francisco,0,2608,74,Cash,0
+T606,1846,6.2,ATM Withdrawal,16,Mobile,Paris,1,798,40,Crypto,0
+T607,4420,215.23,POS Terminal,5,Mobile,San Francisco,0,70,29,Credit Card,0
+T608,9905,57.73,Online Purchase,5,Tablet,Tokyo,1,105,44,Cash,0
+T609,8158,26.52,ATM Withdrawal,13,Tablet,London,1,2700,70,Credit Card,0
+T610,3049,38.38,POS Terminal,6,Desktop,San Francisco,1,3339,76,Crypto,0
+T611,9554,74.87,POS Terminal,15,Tablet,London,0,2375,4,Crypto,0
+T612,8668,87.22,Online Purchase,20,Desktop,Paris,1,421,80,Cash,0
+T613,6855,31.77,ATM Withdrawal,2,Mobile,San Francisco,1,2888,9,Crypto,0
+T614,3060,184.54,POS Terminal,19,Mobile,New York,1,3393,39,Credit Card,0
+T615,5488,74.59,ATM Withdrawal,10,Desktop,Paris,0,1300,49,Credit Card,0
+T616,7168,68.67,POS Terminal,15,Desktop,Tokyo,1,283,95,Credit Card,0
+T617,4099,34.88,Online Purchase,5,Desktop,Paris,0,2709,39,Credit Card,0
+T618,6732,27.6,ATM Withdrawal,19,Desktop,Tokyo,0,1440,58,Cash,0
+T619,9258,14.67,ATM Withdrawal,13,Desktop,London,0,258,43,Debit Card,0
+T620,4808,207.52,ATM Withdrawal,23,Tablet,New York,3,1617,74,Crypto,1
+T621,8989,26.28,POS Terminal,16,Tablet,London,0,1936,53,Debit Card,0
+T622,6056,2.27,ATM Withdrawal,22,Desktop,Paris,1,3277,2,Debit Card,0
+T623,3192,14.22,POS Terminal,15,Mobile,London,1,594,94,Cash,0
+T624,4863,165.82,ATM Withdrawal,18,Tablet,New York,1,2592,90,Cash,0
+T625,7863,193.58,ATM Withdrawal,4,Tablet,Tokyo,1,3233,5,Debit Card,0
+T626,2852,67.78,ATM Withdrawal,0,Desktop,Paris,0,856,3,Debit Card,0
+T627,2063,26.62,POS Terminal,21,Desktop,Tokyo,0,1993,18,Debit Card,0
+T628,1569,13.87,Online Purchase,3,Desktop,San Francisco,1,110,73,Debit Card,0
+T629,8140,119.3,POS Terminal,23,Desktop,San Francisco,6,3365,73,Cash,1
+T630,5330,28.38,Online Purchase,18,Tablet,Tokyo,1,2355,15,Cash,0
+T631,6750,133.51,ATM Withdrawal,11,Mobile,Paris,0,2323,48,Crypto,0
+T632,6600,286.0,Online Purchase,1,Mobile,San Francisco,0,378,64,Cash,0
+T633,8385,29.83,Online Purchase,0,Tablet,San Francisco,0,2352,79,Crypto,0
+T634,6675,1.99,ATM Withdrawal,17,Tablet,Tokyo,0,1360,13,Debit Card,0
+T635,4627,133.95,Online Purchase,5,Desktop,Paris,0,3445,13,Debit Card,0
+T636,6780,29.39,POS Terminal,10,Mobile,Tokyo,8,3532,17,Cash,1
+T637,2148,2.97,ATM Withdrawal,4,Desktop,New York,0,343,82,Debit Card,0
+T638,4696,1218.63,POS Terminal,20,Mobile,San Francisco,4,2365,15,Credit Card,1
+T639,2021,2.75,POS Terminal,3,Mobile,Tokyo,0,860,41,Credit Card,0
+T640,1559,13.94,ATM Withdrawal,23,Mobile,Paris,0,1283,65,Crypto,0
+T641,2721,349.63,POS Terminal,18,Mobile,Paris,2,992,50,Crypto,1
+T642,2959,38.43,Online Purchase,1,Tablet,London,1,3193,63,Debit Card,0
+T643,2877,45.37,Online Purchase,0,Desktop,Paris,9,982,68,Cash,1
+T644,6320,185.9,Online Purchase,20,Desktop,San Francisco,1,3439,55,Cash,0
+T645,7709,30.87,POS Terminal,11,Mobile,New York,0,1610,97,Debit Card,0
+T646,9808,56.27,Online Purchase,16,Mobile,San Francisco,0,900,52,Crypto,0
+T647,1597,853.51,Online Purchase,1,Mobile,Paris,4,890,61,Credit Card,1
+T648,6870,151.65,Online Purchase,6,Tablet,San Francisco,0,2007,63,Cash,0
+T649,2252,39.61,ATM Withdrawal,17,Desktop,London,1,453,69,Credit Card,0
+T650,7748,12.48,Online Purchase,22,Tablet,London,1,1877,36,Crypto,0
+T651,5142,77.65,POS Terminal,6,Tablet,London,0,862,55,Crypto,0
+T652,7420,108.93,POS Terminal,12,Tablet,London,1,2498,54,Debit Card,0
+T653,5835,18.35,POS Terminal,18,Desktop,Paris,0,689,89,Crypto,0
+T654,3734,23.56,POS Terminal,21,Mobile,Tokyo,1,3121,27,Cash,0
+T655,2062,24.43,ATM Withdrawal,18,Desktop,Tokyo,0,504,99,Cash,0
+T656,3739,10.99,ATM Withdrawal,21,Desktop,Tokyo,0,1490,24,Crypto,0
+T657,3779,202.7,ATM Withdrawal,1,Tablet,New York,1,3611,3,Debit Card,0
+T658,5000,45.97,Online Purchase,3,Desktop,Tokyo,1,3402,60,Crypto,0
+T659,2895,311.57,POS Terminal,17,Tablet,San Francisco,1,3252,88,Cash,0
+T660,6311,100.04,Online Purchase,19,Mobile,San Francisco,1,1717,40,Cash,0
+T661,8125,439.56,ATM Withdrawal,1,Tablet,Paris,0,3241,46,Crypto,0
+T662,6122,52.94,ATM Withdrawal,21,Mobile,Tokyo,0,1460,68,Crypto,0
+T663,6124,431.48,ATM Withdrawal,21,Tablet,London,0,2551,90,Debit Card,0
+T664,5662,10.32,POS Terminal,5,Tablet,Paris,1,3165,82,Debit Card,0
+T665,3839,32.05,Online Purchase,13,Mobile,Tokyo,1,1212,32,Cash,0
+T666,1580,67.07,ATM Withdrawal,2,Mobile,Paris,1,1274,69,Crypto,0
+T667,3811,247.09,POS Terminal,7,Tablet,New York,0,883,63,Cash,0
+T668,3511,19.92,POS Terminal,10,Tablet,New York,0,963,82,Cash,0
+T669,1262,37.88,ATM Withdrawal,23,Tablet,Tokyo,1,392,61,Debit Card,0
+T670,4840,78.01,POS Terminal,5,Desktop,New York,1,3409,84,Debit Card,0
+T671,3125,171.03,Online Purchase,22,Tablet,New York,1,639,76,Cash,0
+T672,8804,51.58,POS Terminal,20,Mobile,Tokyo,1,2043,19,Debit Card,0
+T673,5249,31.97,POS Terminal,20,Tablet,London,0,1132,75,Crypto,0
+T674,3368,190.1,Online Purchase,11,Mobile,Paris,1,435,42,Credit Card,0
+T675,7469,316.12,POS Terminal,23,Desktop,Paris,1,1303,76,Crypto,0
+T676,7278,296.53,Online Purchase,16,Tablet,San Francisco,1,2972,17,Crypto,0
+T677,6177,116.44,Online Purchase,5,Tablet,Paris,0,1845,35,Credit Card,0
+T678,8805,346.98,ATM Withdrawal,1,Desktop,Paris,0,1363,98,Crypto,0
+T679,2122,196.7,POS Terminal,19,Desktop,London,1,2683,85,Cash,0
+T680,8102,109.01,ATM Withdrawal,10,Tablet,London,0,3152,71,Credit Card,0
+T681,9647,89.73,ATM Withdrawal,5,Tablet,New York,0,1231,32,Credit Card,0
+T682,7002,119.56,POS Terminal,14,Tablet,San Francisco,1,402,67,Credit Card,0
+T683,9010,17.38,POS Terminal,10,Desktop,New York,0,1707,6,Credit Card,0
+T684,1055,100.28,ATM Withdrawal,20,Desktop,New York,1,552,67,Cash,0
+T685,9571,1.31,Online Purchase,1,Mobile,London,1,1460,67,Credit Card,0
+T686,6088,141.98,Online Purchase,7,Mobile,San Francisco,0,801,86,Credit Card,0
+T687,1665,543.52,ATM Withdrawal,10,Desktop,Paris,1,43,70,Debit Card,1
+T688,5859,34.69,POS Terminal,18,Tablet,London,1,1599,10,Credit Card,0
+T689,8390,287.56,Online Purchase,11,Desktop,Paris,0,2064,48,Credit Card,0
+T690,9004,189.18,Online Purchase,1,Desktop,San Francisco,1,364,97,Debit Card,0
+T691,9915,19.27,Online Purchase,1,Tablet,San Francisco,0,209,76,Cash,0
+T692,7359,527.19,POS Terminal,0,Tablet,San Francisco,1,2666,50,Debit Card,0
+T693,4108,95.68,POS Terminal,22,Mobile,San Francisco,0,2943,49,Credit Card,0
+T694,8846,446.01,Online Purchase,4,Desktop,San Francisco,6,1610,63,Debit Card,1
+T695,6567,7.06,POS Terminal,1,Tablet,Tokyo,0,2242,31,Debit Card,0
+T696,6172,249.27,POS Terminal,0,Mobile,San Francisco,1,422,51,Crypto,0
+T697,3385,90.7,ATM Withdrawal,22,Mobile,London,0,2245,82,Crypto,0
+T698,1876,32.04,ATM Withdrawal,20,Mobile,Tokyo,0,2811,38,Credit Card,0
+T699,1004,33.83,Online Purchase,15,Desktop,Tokyo,1,525,65,Cash,0
+T700,1671,43.33,POS Terminal,7,Desktop,New York,0,80,51,Debit Card,0
+T701,6222,95.95,ATM Withdrawal,17,Desktop,Paris,0,1625,81,Crypto,0
+T702,5432,329.49,Online Purchase,3,Mobile,San Francisco,0,1411,59,Credit Card,0
+T703,3336,102.39,POS Terminal,17,Desktop,London,0,68,39,Crypto,0
+T704,4506,55.54,POS Terminal,21,Tablet,Paris,0,2642,98,Debit Card,0
+T705,4687,93.2,POS Terminal,15,Tablet,London,1,1028,77,Cash,0
+T706,9901,83.56,ATM Withdrawal,21,Mobile,Tokyo,1,2613,24,Cash,0
+T707,1825,6.64,POS Terminal,21,Tablet,London,0,3005,50,Crypto,0
+T708,9172,172.94,ATM Withdrawal,5,Mobile,London,0,1395,82,Cash,0
+T709,1716,3.09,POS Terminal,1,Tablet,Paris,1,868,83,Crypto,0
+T710,8065,367.13,POS Terminal,12,Tablet,Tokyo,1,3204,31,Crypto,1
+T711,2733,224.61,POS Terminal,15,Tablet,New York,0,3620,29,Credit Card,0
+T712,5413,276.19,POS Terminal,2,Desktop,Paris,0,816,94,Credit Card,0
+T713,1005,105.23,POS Terminal,15,Tablet,New York,0,1688,87,Crypto,0
+T714,9905,198.63,ATM Withdrawal,5,Mobile,London,1,2259,24,Debit Card,0
+T715,6188,158.38,ATM Withdrawal,3,Mobile,Tokyo,1,3030,87,Credit Card,0
+T716,6988,65.38,POS Terminal,20,Mobile,San Francisco,1,1511,39,Cash,0
+T717,5916,321.91,ATM Withdrawal,23,Tablet,London,0,2404,42,Debit Card,1
+T718,7024,1.94,Online Purchase,14,Mobile,Tokyo,0,314,33,Debit Card,0
+T719,7893,9.37,ATM Withdrawal,21,Desktop,Paris,0,1446,72,Cash,0
+T720,3433,86.89,POS Terminal,14,Desktop,London,0,1504,68,Crypto,0
+T721,7238,1.84,ATM Withdrawal,13,Desktop,New York,0,2143,78,Debit Card,0
+T722,4756,12.94,POS Terminal,11,Mobile,San Francisco,0,2428,63,Credit Card,0
+T723,6287,73.6,Online Purchase,20,Mobile,London,1,2773,94,Crypto,0
+T724,7799,77.93,POS Terminal,4,Tablet,Paris,0,1275,64,Credit Card,0
+T725,6892,52.66,ATM Withdrawal,8,Mobile,New York,0,2658,25,Cash,0
+T726,2540,105.08,POS Terminal,23,Tablet,San Francisco,1,848,62,Credit Card,0
+T727,8673,110.13,ATM Withdrawal,19,Desktop,Tokyo,1,3021,77,Crypto,0
+T728,2409,128.53,Online Purchase,11,Mobile,New York,0,180,72,Crypto,0
+T729,7892,91.76,Online Purchase,7,Desktop,Paris,0,1216,87,Crypto,0
+T730,3674,117.82,ATM Withdrawal,0,Mobile,London,0,2498,80,Crypto,0
+T731,6625,31.06,ATM Withdrawal,12,Tablet,London,0,2977,27,Cash,0
+T732,2685,54.29,POS Terminal,8,Desktop,San Francisco,0,92,59,Cash,0
+T733,6878,52.65,Online Purchase,4,Desktop,London,0,2592,20,Credit Card,0
+T734,6408,79.75,Online Purchase,4,Desktop,New York,1,3231,72,Crypto,0
+T735,7530,23.66,Online Purchase,17,Tablet,Tokyo,1,2730,67,Cash,0
+T736,1539,122.68,POS Terminal,3,Mobile,Tokyo,0,1075,56,Crypto,0
+T737,7197,160.34,POS Terminal,0,Tablet,Tokyo,1,740,85,Credit Card,0
+T738,5729,74.74,Online Purchase,6,Tablet,New York,0,3177,57,Debit Card,0
+T739,7592,329.74,Online Purchase,23,Desktop,San Francisco,5,2757,20,Debit Card,1
+T740,5206,55.9,Online Purchase,21,Desktop,Tokyo,1,2660,49,Crypto,0
+T741,6951,251.82,Online Purchase,2,Desktop,New York,1,989,61,Crypto,0
+T742,5673,164.95,ATM Withdrawal,0,Desktop,London,0,1546,26,Credit Card,0
+T743,9308,35.81,Online Purchase,21,Mobile,Tokyo,1,1928,28,Cash,0
+T744,6949,123.16,ATM Withdrawal,23,Tablet,Tokyo,0,1554,80,Debit Card,0
+T745,4748,131.89,Online Purchase,21,Tablet,London,0,2695,58,Crypto,0
+T746,5465,329.66,ATM Withdrawal,12,Tablet,London,1,3382,45,Credit Card,0
+T747,4486,42.45,ATM Withdrawal,8,Mobile,San Francisco,1,658,78,Credit Card,0
+T748,3000,9.86,Online Purchase,15,Desktop,Tokyo,0,2965,19,Cash,0
+T749,5363,744.17,POS Terminal,2,Mobile,New York,1,3579,97,Crypto,0
+T750,8723,143.14,POS Terminal,21,Mobile,Paris,0,2687,58,Credit Card,0
+T751,5637,49.19,ATM Withdrawal,0,Tablet,San Francisco,0,1054,16,Credit Card,0
+T752,6536,149.88,Online Purchase,5,Tablet,Paris,0,655,55,Debit Card,0
+T753,7546,119.54,POS Terminal,13,Tablet,London,0,871,35,Credit Card,0
+T754,4636,117.97,Online Purchase,12,Desktop,San Francisco,1,333,83,Debit Card,0
+T755,8455,106.49,ATM Withdrawal,12,Mobile,London,1,1770,29,Debit Card,0
+T756,4644,29.65,Online Purchase,9,Desktop,New York,0,2285,3,Cash,0
+T757,8140,19.5,Online Purchase,11,Desktop,Tokyo,0,2085,72,Debit Card,0
+T758,6569,47.84,ATM Withdrawal,18,Desktop,San Francisco,0,3378,41,Debit Card,0
+T759,7028,151.76,Online Purchase,19,Tablet,San Francisco,0,1721,44,Crypto,0
+T760,7484,114.1,POS Terminal,12,Mobile,Tokyo,0,997,3,Crypto,0
+T761,4943,16.98,Online Purchase,14,Desktop,San Francisco,1,3272,84,Credit Card,0
+T762,5282,259.36,POS Terminal,5,Tablet,New York,1,1681,75,Debit Card,0
+T763,5611,50.68,Online Purchase,9,Mobile,Tokyo,0,254,71,Credit Card,0
+T764,3219,261.73,Online Purchase,5,Tablet,Tokyo,0,1389,31,Crypto,0
+T765,8266,36.81,Online Purchase,9,Mobile,London,1,207,98,Cash,0
+T766,5910,28.4,POS Terminal,16,Desktop,London,1,1194,46,Credit Card,0
+T767,2802,12.85,POS Terminal,9,Tablet,London,0,642,74,Debit Card,0
+T768,8555,125.87,Online Purchase,1,Mobile,Tokyo,1,3229,39,Crypto,0
+T769,7949,45.0,Online Purchase,12,Tablet,London,0,2386,3,Crypto,0
+T770,6578,19.41,Online Purchase,3,Desktop,London,0,1178,4,Credit Card,0
+T771,7905,54.43,Online Purchase,14,Desktop,Tokyo,0,3223,79,Crypto,0
+T772,9082,116.95,POS Terminal,7,Desktop,London,0,2804,82,Credit Card,0
+T773,2865,6.33,Online Purchase,17,Desktop,San Francisco,0,1159,47,Debit Card,0
+T774,1301,262.77,ATM Withdrawal,16,Desktop,San Francisco,1,2105,80,Credit Card,0
+T775,3558,576.81,ATM Withdrawal,8,Mobile,London,1,2636,77,Crypto,0
+T776,9427,377.99,POS Terminal,6,Desktop,London,0,1730,23,Credit Card,0
+T777,9164,118.64,POS Terminal,6,Mobile,Paris,0,405,19,Credit Card,0
+T778,8513,82.02,POS Terminal,20,Desktop,Tokyo,0,2870,90,Credit Card,0
+T779,7019,14.72,Online Purchase,12,Mobile,San Francisco,1,1533,42,Cash,0
+T780,7614,113.99,Online Purchase,8,Mobile,New York,1,2670,6,Cash,0
+T781,9580,52.24,POS Terminal,13,Tablet,New York,1,2373,7,Cash,0
+T782,5849,230.96,POS Terminal,13,Mobile,Paris,0,3327,31,Debit Card,0
+T783,7371,5.99,POS Terminal,7,Tablet,New York,1,2188,87,Credit Card,0
+T784,4368,76.64,ATM Withdrawal,18,Mobile,New York,1,1102,23,Crypto,0
+T785,6134,31.79,Online Purchase,17,Desktop,London,1,2606,33,Credit Card,0
+T786,8651,161.81,ATM Withdrawal,23,Tablet,Tokyo,0,2638,81,Debit Card,0
+T787,5227,202.54,POS Terminal,5,Desktop,Paris,1,3580,97,Crypto,0
+T788,1876,30.08,Online Purchase,11,Desktop,New York,1,2258,3,Crypto,0
+T789,4672,141.99,ATM Withdrawal,7,Mobile,London,1,2138,79,Cash,0
+T790,7873,111.44,ATM Withdrawal,2,Tablet,San Francisco,0,148,12,Crypto,0
+T791,3027,41.83,POS Terminal,10,Desktop,New York,0,730,32,Credit Card,0
+T792,7132,163.82,POS Terminal,15,Tablet,Paris,1,1485,67,Credit Card,0
+T793,2604,36.12,ATM Withdrawal,0,Mobile,Tokyo,1,958,27,Cash,0
+T794,8245,114.96,Online Purchase,3,Desktop,London,1,45,40,Debit Card,0
+T795,6560,131.17,ATM Withdrawal,18,Tablet,London,1,1234,45,Credit Card,0
+T796,1667,73.35,POS Terminal,22,Mobile,London,1,991,82,Credit Card,0
+T797,5621,23.83,Online Purchase,20,Mobile,San Francisco,0,2103,11,Cash,0
+T798,3950,210.89,ATM Withdrawal,4,Tablet,London,1,2277,1,Crypto,0
+T799,5809,182.09,Online Purchase,12,Tablet,Tokyo,1,403,87,Crypto,0
+T800,3156,225.21,POS Terminal,14,Desktop,Tokyo,0,2884,49,Credit Card,0
+T801,4152,52.55,ATM Withdrawal,2,Desktop,New York,0,144,88,Debit Card,0
+T802,9322,68.99,ATM Withdrawal,17,Desktop,San Francisco,1,154,24,Credit Card,0
+T803,7042,133.33,Online Purchase,16,Tablet,Tokyo,1,2522,30,Crypto,0
+T804,8509,40.81,ATM Withdrawal,4,Tablet,London,0,139,76,Crypto,0
+T805,1830,276.83,ATM Withdrawal,8,Mobile,Paris,1,546,74,Crypto,0
+T806,9924,6.23,POS Terminal,12,Mobile,San Francisco,1,768,25,Credit Card,0
+T807,6811,163.99,POS Terminal,1,Mobile,San Francisco,1,277,48,Credit Card,0
+T808,2816,9.59,POS Terminal,8,Mobile,Tokyo,0,1322,31,Credit Card,0
+T809,9434,7.0,POS Terminal,10,Desktop,New York,1,2776,67,Crypto,0
+T810,1716,558.63,Online Purchase,18,Desktop,London,1,3530,19,Debit Card,1
+T811,9110,31.29,ATM Withdrawal,3,Desktop,New York,0,2839,86,Credit Card,0
+T812,7668,48.31,ATM Withdrawal,16,Desktop,Paris,0,180,98,Crypto,0
+T813,3635,36.46,Online Purchase,17,Mobile,Tokyo,1,3099,52,Crypto,0
+T814,4900,77.47,Online Purchase,13,Desktop,Tokyo,0,694,85,Cash,0
+T815,3590,161.12,Online Purchase,9,Desktop,Paris,0,2333,90,Credit Card,0
+T816,2841,42.74,Online Purchase,20,Desktop,New York,1,2306,66,Crypto,0
+T817,3048,203.18,Online Purchase,23,Desktop,London,1,62,27,Cash,0
+T818,5931,20.47,ATM Withdrawal,7,Desktop,San Francisco,0,547,64,Debit Card,0
+T819,7941,23.38,Online Purchase,13,Mobile,New York,1,2870,2,Cash,0
+T820,8339,24.91,Online Purchase,11,Mobile,New York,0,920,93,Cash,0
+T821,4141,135.75,Online Purchase,19,Tablet,London,0,573,77,Credit Card,0
+T822,1995,19.67,Online Purchase,23,Tablet,New York,0,1358,57,Debit Card,0
+T823,4843,25.1,ATM Withdrawal,18,Tablet,Tokyo,1,3206,57,Crypto,0
+T824,6915,4.81,POS Terminal,7,Mobile,Paris,0,1270,2,Debit Card,0
+T825,6691,70.82,ATM Withdrawal,2,Desktop,New York,1,1185,84,Crypto,0
+T826,4490,123.36,POS Terminal,12,Mobile,Paris,0,1851,87,Debit Card,0
+T827,2792,1.22,ATM Withdrawal,23,Tablet,New York,0,3429,81,Credit Card,0
+T828,1077,47.9,POS Terminal,23,Desktop,London,1,932,41,Cash,0
+T829,1117,108.42,ATM Withdrawal,16,Mobile,Paris,1,723,44,Cash,0
+T830,2267,63.88,POS Terminal,9,Tablet,Tokyo,0,2916,81,Debit Card,0
+T831,2079,112.12,POS Terminal,21,Tablet,San Francisco,5,3350,75,Crypto,1
+T832,8648,50.45,POS Terminal,8,Mobile,New York,0,3150,30,Cash,0
+T833,8892,128.11,ATM Withdrawal,7,Tablet,New York,1,199,3,Credit Card,0
+T834,6801,68.35,ATM Withdrawal,22,Mobile,San Francisco,0,455,36,Crypto,0
+T835,1091,97.53,ATM Withdrawal,17,Mobile,Paris,3,917,11,Cash,1
+T836,8114,350.06,POS Terminal,11,Tablet,New York,0,898,64,Credit Card,0
+T837,6246,634.73,Online Purchase,3,Mobile,London,3,1519,46,Debit Card,1
+T838,1918,230.28,Online Purchase,4,Desktop,Tokyo,0,2157,1,Credit Card,0
+T839,7585,147.36,POS Terminal,2,Tablet,Tokyo,0,535,69,Cash,0
+T840,2581,11.87,ATM Withdrawal,7,Desktop,Paris,1,3536,57,Credit Card,0
+T841,5018,144.74,Online Purchase,10,Tablet,Paris,0,2215,57,Crypto,0
+T842,7015,1.8,ATM Withdrawal,17,Tablet,New York,1,2727,27,Crypto,0
+T843,2648,618.22,POS Terminal,16,Tablet,Tokyo,0,1546,90,Credit Card,0
+T844,8869,10.47,Online Purchase,6,Tablet,New York,0,90,45,Crypto,0
+T845,4584,348.72,ATM Withdrawal,8,Tablet,Paris,1,433,87,Crypto,0
+T846,4086,88.34,POS Terminal,14,Desktop,Paris,1,2557,45,Debit Card,0
+T847,9208,19.42,ATM Withdrawal,8,Tablet,London,0,3366,31,Cash,0
+T848,3911,354.25,POS Terminal,1,Desktop,Tokyo,0,1421,1,Debit Card,0
+T849,2365,43.17,ATM Withdrawal,22,Tablet,Tokyo,0,1008,58,Crypto,0
+T850,9567,9.17,POS Terminal,14,Desktop,San Francisco,0,2902,21,Debit Card,0
+T851,1260,16.54,Online Purchase,12,Mobile,New York,0,2843,66,Cash,0
+T852,1094,10.65,Online Purchase,5,Tablet,Paris,1,2706,86,Crypto,0
+T853,4925,60.65,POS Terminal,3,Mobile,New York,0,1848,22,Crypto,0
+T854,5143,83.77,POS Terminal,23,Mobile,San Francisco,1,1217,35,Credit Card,0
+T855,6966,110.71,POS Terminal,4,Desktop,San Francisco,0,1962,27,Debit Card,0
+T856,3681,368.06,POS Terminal,5,Tablet,New York,0,2911,3,Credit Card,0
+T857,8449,101.92,POS Terminal,4,Desktop,San Francisco,1,1335,46,Crypto,0
+T858,4446,299.5,POS Terminal,23,Mobile,London,1,1153,89,Credit Card,0
+T859,2065,156.08,Online Purchase,16,Tablet,London,1,1979,51,Debit Card,0
+T860,5186,86.44,Online Purchase,17,Desktop,Tokyo,0,226,8,Crypto,0
+T861,5146,17.27,POS Terminal,18,Desktop,London,1,1566,53,Crypto,0
+T862,7316,82.62,Online Purchase,8,Desktop,Tokyo,0,344,3,Credit Card,0
+T863,4327,77.0,ATM Withdrawal,0,Mobile,London,1,2400,28,Cash,0
+T864,5493,35.14,POS Terminal,21,Tablet,London,1,2284,21,Crypto,0
+T865,1784,68.49,Online Purchase,18,Tablet,Paris,1,232,87,Crypto,0
+T866,3703,39.33,Online Purchase,2,Desktop,San Francisco,0,836,61,Cash,0
+T867,2016,27.2,ATM Withdrawal,4,Desktop,New York,0,2714,80,Crypto,0
+T868,4510,78.07,ATM Withdrawal,7,Tablet,Paris,0,631,29,Crypto,0
+T869,1161,10.99,Online Purchase,7,Tablet,Paris,0,3143,74,Debit Card,0
+T870,1519,212.06,Online Purchase,11,Mobile,San Francisco,1,584,89,Cash,1
+T871,1574,205.45,ATM Withdrawal,11,Tablet,London,0,2954,58,Cash,0
+T872,6051,1.32,ATM Withdrawal,16,Desktop,Paris,1,3203,48,Credit Card,0
+T873,3871,38.0,ATM Withdrawal,16,Desktop,Paris,1,2902,76,Debit Card,0
+T874,8683,93.58,Online Purchase,23,Mobile,New York,1,1681,8,Debit Card,0
+T875,1249,105.34,POS Terminal,19,Tablet,London,0,2476,33,Crypto,0
+T876,3513,14.78,POS Terminal,4,Mobile,Paris,5,3551,57,Debit Card,1
+T877,5632,26.39,POS Terminal,22,Mobile,San Francisco,0,2836,35,Crypto,0
+T878,5893,472.94,POS Terminal,22,Mobile,New York,0,3447,63,Debit Card,0
+T879,8041,20.08,POS Terminal,10,Tablet,New York,1,1153,55,Crypto,0
+T880,4170,204.1,POS Terminal,22,Mobile,Paris,1,1026,3,Crypto,0
+T881,2276,66.08,Online Purchase,2,Mobile,New York,1,3498,70,Debit Card,0
+T882,5508,168.33,POS Terminal,9,Tablet,Tokyo,0,2049,56,Credit Card,1
+T883,7241,170.28,POS Terminal,19,Mobile,London,1,2739,13,Crypto,0
+T884,5178,289.34,POS Terminal,9,Tablet,London,1,414,27,Debit Card,0
+T885,4009,52.5,Online Purchase,5,Desktop,Tokyo,0,2839,43,Credit Card,0
+T886,7371,51.8,Online Purchase,14,Tablet,London,0,574,74,Credit Card,0
+T887,5530,143.67,Online Purchase,17,Desktop,New York,1,1382,5,Cash,0
+T888,3786,118.74,Online Purchase,6,Desktop,San Francisco,1,663,90,Credit Card,0
+T889,2291,11.27,Online Purchase,23,Mobile,San Francisco,1,1717,87,Debit Card,0
+T890,2495,90.41,Online Purchase,15,Tablet,New York,0,143,42,Crypto,0
+T891,1133,27.12,ATM Withdrawal,11,Mobile,Tokyo,1,2912,9,Debit Card,0
+T892,7966,151.34,Online Purchase,8,Mobile,London,0,3347,75,Debit Card,0
+T893,8526,35.26,ATM Withdrawal,17,Tablet,Tokyo,1,3227,20,Cash,0
+T894,3695,30.03,Online Purchase,6,Desktop,Tokyo,0,556,20,Cash,0
+T895,8560,42.45,Online Purchase,3,Mobile,Paris,1,5,81,Cash,0
+T896,4228,118.76,POS Terminal,11,Tablet,San Francisco,0,1644,60,Cash,0
+T897,6864,126.96,POS Terminal,15,Tablet,London,0,2132,45,Crypto,0
+T898,7506,27.03,POS Terminal,7,Tablet,Tokyo,0,1392,92,Debit Card,0
+T899,7937,114.29,POS Terminal,23,Desktop,New York,0,1734,13,Cash,0
+T900,5468,41.1,POS Terminal,22,Mobile,London,1,3311,77,Debit Card,0
+T901,3878,11.3,ATM Withdrawal,23,Mobile,New York,1,1408,34,Credit Card,0
+T902,9130,114.98,Online Purchase,11,Mobile,Paris,0,2946,13,Crypto,0
+T903,7767,25.7,POS Terminal,9,Desktop,Paris,0,3460,25,Credit Card,0
+T904,4775,3.74,POS Terminal,1,Tablet,London,1,2428,34,Crypto,0
+T905,7944,33.86,Online Purchase,7,Mobile,San Francisco,0,854,55,Credit Card,0
+T906,2531,132.09,Online Purchase,13,Desktop,Paris,0,3141,29,Credit Card,0
+T907,9867,49.84,ATM Withdrawal,6,Tablet,Tokyo,1,219,47,Cash,0
+T908,8783,14.01,ATM Withdrawal,18,Tablet,Tokyo,1,2857,69,Crypto,0
+T909,5146,142.83,Online Purchase,13,Tablet,New York,1,418,21,Cash,0
+T910,1950,11.17,ATM Withdrawal,2,Tablet,New York,0,3383,77,Crypto,0
+T911,1302,79.9,POS Terminal,16,Desktop,San Francisco,1,3299,64,Debit Card,0
+T912,1391,97.86,POS Terminal,19,Desktop,San Francisco,1,2942,80,Cash,0
+T913,4444,43.1,ATM Withdrawal,16,Desktop,San Francisco,0,3192,94,Debit Card,0
+T914,2699,465.0,POS Terminal,16,Tablet,San Francisco,6,3287,90,Credit Card,1
+T915,6486,3.21,POS Terminal,22,Mobile,London,0,3298,12,Crypto,0
+T916,5175,204.6,POS Terminal,15,Desktop,London,1,3162,68,Cash,0
+T917,8546,170.07,POS Terminal,3,Desktop,New York,0,1186,70,Cash,0
+T918,1502,15.01,POS Terminal,23,Tablet,Paris,1,1404,93,Cash,0
+T919,1384,22.55,POS Terminal,1,Desktop,London,1,2716,73,Debit Card,0
+T920,3427,105.46,ATM Withdrawal,16,Desktop,San Francisco,0,3531,1,Debit Card,0
+T921,3472,13.74,ATM Withdrawal,23,Tablet,San Francisco,1,423,2,Crypto,0
+T922,8041,77.64,ATM Withdrawal,19,Tablet,London,0,1100,33,Credit Card,0
+T923,6276,2.69,Online Purchase,12,Mobile,Tokyo,0,1538,75,Crypto,0
+T924,7413,190.67,POS Terminal,0,Mobile,Paris,0,1608,25,Cash,0
+T925,8208,23.31,POS Terminal,21,Mobile,London,1,2507,31,Cash,0
+T926,9702,29.8,ATM Withdrawal,17,Tablet,San Francisco,1,1444,20,Debit Card,0
+T927,7331,226.66,Online Purchase,20,Mobile,New York,0,3011,34,Crypto,0
+T928,8004,147.14,POS Terminal,5,Mobile,New York,1,3327,99,Cash,0
+T929,6759,176.56,ATM Withdrawal,7,Tablet,London,0,3204,51,Debit Card,0
+T930,7996,110.14,ATM Withdrawal,3,Desktop,Tokyo,1,2442,49,Credit Card,0
+T931,6415,91.78,POS Terminal,10,Tablet,San Francisco,1,679,93,Crypto,0
+T932,7313,25.94,Online Purchase,14,Mobile,New York,0,1014,75,Debit Card,0
+T933,7943,8.44,Online Purchase,18,Tablet,New York,0,2441,13,Cash,0
+T934,6745,31.33,Online Purchase,9,Tablet,New York,0,1245,41,Crypto,0
+T935,6534,129.01,Online Purchase,1,Mobile,London,0,866,34,Cash,0
+T936,3712,172.87,POS Terminal,12,Tablet,London,1,2595,76,Debit Card,0
+T937,2296,2.39,ATM Withdrawal,14,Desktop,Tokyo,1,703,11,Credit Card,0
+T938,4330,106.93,POS Terminal,3,Mobile,Tokyo,1,969,2,Cash,0
+T939,9392,144.23,ATM Withdrawal,18,Tablet,Tokyo,0,996,45,Debit Card,0
+T940,1775,31.57,Online Purchase,0,Desktop,Tokyo,0,1142,58,Debit Card,0
+T941,9135,45.81,POS Terminal,22,Tablet,San Francisco,0,3276,84,Debit Card,0
+T942,2854,60.58,ATM Withdrawal,16,Mobile,Paris,0,509,56,Cash,0
+T943,2906,93.63,ATM Withdrawal,22,Desktop,San Francisco,0,446,17,Cash,0
+T944,8730,46.72,Online Purchase,1,Mobile,Tokyo,1,69,33,Cash,0
+T945,6191,133.75,Online Purchase,9,Mobile,Paris,0,531,91,Debit Card,0
+T946,3814,210.8,ATM Withdrawal,19,Mobile,Tokyo,1,1321,5,Debit Card,0
+T947,6240,74.48,POS Terminal,3,Mobile,Paris,0,1629,51,Cash,0
+T948,1206,18.84,POS Terminal,18,Mobile,San Francisco,1,1723,52,Credit Card,0
+T949,8830,126.63,ATM Withdrawal,4,Desktop,London,1,1402,58,Credit Card,0
+T950,4073,107.56,Online Purchase,10,Mobile,New York,0,487,13,Cash,0
+T951,9319,86.77,ATM Withdrawal,18,Desktop,Tokyo,0,1840,38,Cash,0
+T952,2060,5.96,Online Purchase,17,Mobile,Tokyo,0,2760,26,Credit Card,0
+T953,8392,49.31,POS Terminal,14,Mobile,San Francisco,1,3632,69,Cash,0
+T954,6971,65.24,POS Terminal,2,Mobile,Paris,1,1599,88,Credit Card,0
+T955,4876,132.28,POS Terminal,0,Tablet,New York,1,119,29,Debit Card,0
+T956,5033,256.08,POS Terminal,18,Desktop,Tokyo,1,1422,98,Debit Card,0
+T957,6124,33.53,POS Terminal,15,Mobile,San Francisco,0,3444,50,Credit Card,0
+T958,8419,55.42,Online Purchase,19,Mobile,New York,1,1333,68,Cash,0
+T959,5846,24.75,POS Terminal,20,Mobile,London,1,655,29,Debit Card,0
+T960,7881,159.86,POS Terminal,0,Mobile,New York,0,1468,22,Debit Card,0
+T961,6463,679.91,ATM Withdrawal,14,Mobile,San Francisco,9,432,19,Debit Card,1
+T962,7295,279.8,Online Purchase,6,Tablet,London,0,3381,61,Debit Card,0
+T963,1698,8.18,ATM Withdrawal,7,Mobile,London,1,1756,84,Credit Card,0
+T964,7565,19.06,Online Purchase,0,Tablet,Paris,0,2761,12,Credit Card,0
+T965,1098,206.89,Online Purchase,20,Mobile,London,0,2525,1,Crypto,0
+T966,2069,527.59,Online Purchase,10,Desktop,London,0,350,25,Credit Card,1
+T967,6390,42.61,ATM Withdrawal,4,Desktop,Paris,1,2295,9,Cash,0
+T968,8400,2.47,Online Purchase,23,Mobile,Tokyo,0,2889,49,Credit Card,0
+T969,6450,8.64,POS Terminal,2,Desktop,San Francisco,0,3123,41,Credit Card,0
+T970,6126,94.41,ATM Withdrawal,8,Tablet,San Francisco,0,2004,94,Credit Card,0
+T971,8240,19.99,ATM Withdrawal,14,Mobile,London,0,1967,25,Credit Card,0
+T972,5555,324.6,POS Terminal,21,Desktop,London,1,2858,95,Credit Card,0
+T973,8951,728.72,Online Purchase,19,Mobile,New York,0,1130,71,Crypto,1
+T974,9384,169.13,ATM Withdrawal,11,Mobile,San Francisco,4,2505,69,Debit Card,1
+T975,4170,19.1,ATM Withdrawal,23,Mobile,Paris,0,2087,84,Cash,0
+T976,6732,344.81,POS Terminal,2,Desktop,Paris,1,1717,30,Debit Card,0
+T977,9155,8.01,ATM Withdrawal,15,Tablet,London,1,3084,69,Credit Card,0
+T978,4242,19.28,ATM Withdrawal,12,Desktop,New York,0,278,16,Cash,0
+T979,1197,25.0,Online Purchase,8,Mobile,Tokyo,1,546,95,Crypto,0
+T980,7269,86.79,ATM Withdrawal,6,Desktop,San Francisco,1,1016,92,Crypto,0
+T981,2028,100.37,Online Purchase,10,Desktop,Tokyo,1,3326,89,Cash,0
+T982,8984,3.68,POS Terminal,22,Desktop,New York,1,1120,2,Cash,0
+T983,2899,21.16,ATM Withdrawal,18,Mobile,San Francisco,1,3427,36,Crypto,0
+T984,8343,114.97,Online Purchase,22,Mobile,New York,0,477,42,Debit Card,0
+T985,7456,50.17,Online Purchase,16,Desktop,New York,1,3210,32,Crypto,0
+T986,4913,147.37,POS Terminal,16,Tablet,New York,0,1386,89,Debit Card,0
+T987,8679,26.22,POS Terminal,10,Mobile,London,1,242,46,Cash,0
+T988,5973,54.09,Online Purchase,16,Tablet,Paris,0,2301,3,Credit Card,0
+T989,4385,16.09,ATM Withdrawal,3,Desktop,Tokyo,0,787,56,Crypto,0
+T990,2069,151.22,ATM Withdrawal,14,Mobile,London,1,2314,15,Crypto,0
+T991,1980,16.71,ATM Withdrawal,5,Mobile,London,0,1042,23,Crypto,0
+T992,5234,593.92,ATM Withdrawal,0,Desktop,Tokyo,4,717,43,Debit Card,1
+T993,5300,50.89,POS Terminal,12,Tablet,Paris,1,1870,72,Cash,0
+T994,5555,113.83,POS Terminal,19,Desktop,Tokyo,0,135,62,Cash,0
+T995,1853,139.72,Online Purchase,19,Desktop,London,0,2632,70,Debit Card,0
+T996,6073,65.49,POS Terminal,15,Mobile,New York,0,189,60,Credit Card,0
+T997,3832,199.02,Online Purchase,18,Tablet,London,0,1702,50,Credit Card,0
+T998,5492,3.38,ATM Withdrawal,23,Desktop,Tokyo,0,2401,51,Cash,0
+T999,1827,21.64,POS Terminal,1,Desktop,Tokyo,1,3324,16,Cash,0
